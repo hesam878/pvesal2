@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 ?>
+
 </main>
 
 <footer class="site-footer">
@@ -175,5 +176,7 @@ declare(strict_types=1);
 </div>
 
 <script src="<?= e(asset_url('js/main.js')); ?>"></script>
+
+
 </body>
 </html>

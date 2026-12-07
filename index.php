@@ -1,134 +1,18 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>مجتمع آموزشی شهدای رهپویان وصال | اینجا فقط یک مدرسه نیست</title>
-  <meta name="description" content="مجتمع آموزشی شهدای رهپویان وصال شیراز؛ تربیت محور، از پیش‌دبستانی تا متوسطه دوم، در چهار شعبه پسرانه و دخترانه.">
-  <meta name="theme-color" content="#0c332b">
-  <link rel="icon" type="image/png" href="assets/img/logo-pvesal.png">
-  <link rel="apple-touch-icon" href="assets/img/logo-pvesal.png">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script>document.documentElement.classList.add('js');</script>
-</head>
-<body>
+<?php
+declare(strict_types=1);
 
-  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+$pageTitle = 'مجتمع آموزشی شهدای رهپویان وصال | اینجا فقط یک مدرسه نیست';
+$pageDescription = 'مجتمع آموزشی شهدای رهپویان وصال شیراز؛ تربیت محور، از پیش‌دبستانی تا متوسطه دوم، در چهار شعبه پسرانه و دخترانه.';
+$activePage = 'home';
+$bodyClass = 'page-home';
+$canonicalPath = 'index.php';
 
-  <!-- icon sprite -->
-  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
-    <symbol id="i-arrow-up-left" viewBox="0 0 24 24"><path d="M17 17 7 7M7 7h10M7 7v10"/></symbol>
-    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
-    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
-    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 10v6"/></symbol>
-    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7.5 15h9"/></symbol>
-    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a3 3 0 0 0 3 3M17 6h3a3 3 0 0 1-3 3"/></symbol>
-    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16.2 7.8-2.2 6.2-6.2 2.2 2.2-6.2 6.2-2.2z"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4 1.2-7-5-4.9 7-.9L12 2z"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-    <symbol id="i-location" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l2-5.2a8.4 8.4 0 1 1 16-4.3z"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3.5 20 12 6 20.5v-17z"/></symbol>
-    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
-    <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="m15 10 6-3.5v11L15 14"/></symbol>
-    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 11H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v9c0 2-2 4-4 4M21 11h-5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v9c0 2-2 4-4 4"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
-    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
-    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><path d="M17 13h.01"/></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
-    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 13h6M9 17h4"/></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></symbol>
-    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"/><path d="M1 14h6M9 8h6M17 16h6"/></symbol>
-    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
-  </svg>
+require_once __DIR__ . '/includes/header.php';
+?>
 
-  <!-- announcement -->
-  <div class="announce">
-    <div class="container announce__inner">
-      <span class="announce__dot" aria-hidden="true"></span>
-      <span><strong>پیش‌ثبت‌نام سال تحصیلی ۱۴۰۵–۱۴۰۶ آغاز شد</strong> — ظرفیت هر شعبه محدود است.</span>
-      <a href="#register">ثبت درخواست <svg class="ic"><use href="#i-arrow-left"/></svg></a>
-    </div>
-  </div>
 
-  <!-- header -->
-  <header class="site-header" id="siteHeader">
-    <div class="container header__inner">
-      <a class="brand" href="#top" aria-label="مجتمع آموزشی شهدای رهپویان وصال — صفحه اصلی">
-        <img class="brand__mark" src="assets/img/logo-pvesal.png" alt="" width="44" height="44">
-        <span class="brand__text">
-          <small>مجتمع آموزشی</small>
-          <strong>شهدای رهپویان وصال</strong>
-        </span>
-      </a>
 
-      <nav class="nav" aria-label="منوی اصلی">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="#top" aria-current="page">خانه</a></li>
-          <li class="nav__item"><a class="nav__link" href="#about">درباره مجتمع</a></li>
-          <li class="nav__item has-menu">
-            <a class="nav__link" href="#levels" aria-haspopup="true">
-              مقاطع تحصیلی
-              <svg class="ic"><use href="#i-chevron-down"/></svg>
-            </a>
-            <div class="dropdown" role="menu" aria-label="مقاطع تحصیلی">
-              <a class="dropdown__item" href="#levels" role="menuitem">
-                <span class="dropdown__icon"><svg class="ic"><use href="#i-heart"/></svg></span>
-                <span><strong>پیش‌دبستانی</strong><span>۴ تا ۶ سال، بازی و مهارت</span></span>
-              </a>
-              <a class="dropdown__item" href="#levels" role="menuitem">
-                <span class="dropdown__icon"><svg class="ic"><use href="#i-book"/></svg></span>
-                <span><strong>دبستان</strong><span>پایه‌های اول تا ششم</span></span>
-              </a>
-              <a class="dropdown__item" href="#levels" role="menuitem">
-                <span class="dropdown__icon"><svg class="ic"><use href="#i-compass"/></svg></span>
-                <span><strong>متوسطه اول</strong><span>هفتم تا نهم، کشف استعداد</span></span>
-              </a>
-              <a class="dropdown__item" href="#levels" role="menuitem">
-                <span class="dropdown__icon"><svg class="ic"><use href="#i-cap"/></svg></span>
-                <span><strong>متوسطه دوم</strong><span>ریاضی، تجربی، انسانی</span></span>
-              </a>
-            </div>
-          </li>
-          <li class="nav__item"><a class="nav__link" href="#features">امکانات</a></li>
-          <li class="nav__item"><a class="nav__link" href="#news">اخبار</a></li>
-          <li class="nav__item"><a class="nav__link" href="#principal">ارتباط با مدیر</a></li>
-          <li class="nav__item"><a class="nav__link" href="#contact">تماس با ما</a></li>
-        </ul>
-      </nav>
-
-      <div class="header__actions">
-        <a class="btn btn--ghost btn--sm btn--panel" target="_blank" href="https://rahpouyan.wschool.ir/Panel">
-          <svg class="ic"><use href="#i-user"/></svg>
-          ورود به پنل
-        </a>
-        <a class="btn btn--dark btn--sm btn--cta" href="#register">
-          <span class="dot" aria-hidden="true"></span>
-          پیش‌ثبت‌نام
-        </a>
-        <button class="burger" type="button" id="menuOpen" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileMenu">
-          <svg class="ic"><use href="#i-menu"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
+ 
 
   <!-- mobile menu -->
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
@@ -770,94 +654,7 @@
     </section>
   </main>
 
-  <!-- footer -->
-  <footer class="footer" id="contact">
-    <div class="container">
-      <div class="footer__grid">
-        <div>
-          <a class="brand brand--dark" href="#top" aria-label="مجتمع آموزشی شهدای رهپویان وصال">
-            <img class="brand__mark" src="assets/img/logo-pvesal.png" alt="" width="44" height="44">
-            <span class="brand__text">
-              <small>مجتمع آموزشی</small>
-              <strong>شهدای رهپویان وصال</strong>
-            </span>
-          </a>
-          <p class="footer__desc">
-            از سال ۱۳۸۶ در شیراز؛ تربیت محور، از پیش‌دبستانی تا متوسطه دوم،
-            در چهار شعبه پسرانه و دخترانه.
-          </p>
-          <div class="footer__socials">
-            <a class="footer__social" href="https://instagram.com/pvesal.ir" target="_blank" rel="noopener" aria-label="اینستاگرام مجتمع">
-              <svg class="ic"><use href="#i-instagram"/></svg>
-            </a>
-            <a class="footer__social" href="https://eitaa.com/pvesal" target="_blank" rel="noopener" aria-label="ایتای مجتمع">
-              <svg class="ic"><use href="#i-send"/></svg>
-            </a>
-            <a class="footer__social" href="https://www.aparat.com/pvesal" target="_blank" rel="noopener" aria-label="آپارات مجتمع">
-              <svg class="ic"><use href="#i-play"/></svg>
-            </a>
-          </div>
-        </div>
 
-        <div>
-          <h4>دسترسی سریع</h4>
-          <div class="footer__links">
-            <a href="#about">درباره مجتمع</a>
-            <a href="#levels">مقاطع تحصیلی</a>
-            <a href="#features">امکانات و افتخارات</a>
-            <a href="#news">اخبار و رویدادها</a>
-            <a href="#principal">ارتباط با مدیر</a>
-            <a href="panel.html">پنل کاربری خانواده</a>
-            <a href="#register">پیش‌ثبت‌نام</a>
-          </div>
-        </div>
-
-        <div>
-          <h4>مقاطع</h4>
-          <div class="footer__links">
-            <a href="#levels">پیش‌دبستانی</a>
-            <a href="#levels">دبستان</a>
-            <a href="#levels">متوسطه اول</a>
-            <a href="#levels">متوسطه دوم — ریاضی</a>
-            <a href="#levels">متوسطه دوم — تجربی</a>
-            <a href="#levels">متوسطه دوم — انسانی</a>
-          </div>
-        </div>
-
-        <div>
-          <h4>ارتباط با ما</h4>
-          <ul class="footer__contact">
-            <li>
-              <svg class="ic"><use href="#i-location"/></svg>
-              <span>شعبه پسرانه متوسطه: شیراز، خیابان ملاصدرا، ابتدای خیابان هدایت غربی، پلاک ۲۰۷</span>
-            </li>
-            <li>
-              <svg class="ic"><use href="#i-location"/></svg>
-              <span>شعبه دخترانه متوسطه: شیراز، خیابان کج، کوچه ۲</span>
-            </li>
-            <li>
-              <svg class="ic"><use href="#i-phone"/></svg>
-              <span dir="ltr"><a href="tel:+987132363307">۰۷۱-۳۲۳۶۳۳۰۷</a> / <a href="tel:+987132363308">۰۷۱-۳۲۳۶۳۳۰۸</a></span>
-            </li>
-            <li>
-              <svg class="ic"><use href="#i-message"/></svg>
-              <span>روابط عمومی: <a href="tel:+989172891139" dir="ltr">۰۹۱۷۲۸۹۱۱۳۹</a></span>
-            </li>
-            <li>
-              <svg class="ic"><use href="#i-user"/></svg>
-              <span>دفتر مدیریت: <a href="#principal">ارتباط با حاج آقا انجوی نژاد</a></span>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer__bottom">
-        <span>© ۱۴۰۴ مجتمع آموزشی شهدای رهپویان وصال — همه حقوق محفوظ است.</span>
-        <span>پیشنهاد بازطراحی وب‌سایت • <a href="admin.html">پنل مدیریت (نمایشی)</a></span>
-      </div>
-      <div class="footer__watermark" aria-hidden="true">رهپویان وصال</div>
-    </div>
-  </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">
     <svg class="ic"><use href="#i-check-circle"/></svg>
@@ -865,5 +662,7 @@
   </div>
 
   <script src="assets/js/main.js"></script>
+
+  <?php require_once __DIR__ . '/includes/footer.php'; ?>
 </body>
 </html>
