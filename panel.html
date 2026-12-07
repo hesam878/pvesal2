@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پنل خانواده | مجتمع آموزشی شهدای رهپویان وصال</title>
+  <meta name="description" content="پنل کاربری خانواده‌های مجتمع آموزشی شهدای رهپویان وصال؛ برنامه درسی، کارنامه، حضور و غیاب، پرداخت‌ها و پیام‌ها.">
+  <meta name="theme-color" content="#0c332b">
+  <link rel="icon" type="image/png" href="assets/img/logo-pvesal.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-pvesal.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/panel.css">
+</head>
+<body class="panel-body">
+
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16.2 7.8-2.2 6.2-6.2 2.2 2.2-6.2 6.2-2.2z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4 1.2-7-5-4.9 7-.9L12 2z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-location" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l2-5.2a8.4 8.4 0 1 1 16-4.3z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><path d="M17 13h.01"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"/><path d="M1 14h6M9 8h6M17 16h6"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  </svg>
+
+  <div class="app">
+    <!-- sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="منوی پنل کاربری">
+      <div class="sidebar__top">
+        <a class="brand brand--dark" href="index.html" aria-label="مجتمع آموزشی شهدای رهپویان وصال">
+          <img class="brand__mark" src="assets/img/logo-pvesal.png" alt="" width="44" height="44">
+          <span class="brand__text">
+            <small>مجتمع آموزشی</small>
+            <strong>شهدای رهپویان وصال</strong>
+          </span>
+        </a>
+        <button class="sidebar__close" type="button" id="sidebarClose" aria-label="بستن منو">
+          <svg class="ic"><use href="#i-close"/></svg>
+        </button>
+      </div>
+
+      <div class="side-user">
+        <span class="side-user__avatar" aria-hidden="true">م</span>
+        <div>
+          <strong>مریم رضایی</strong>
+          <small>والد دانش‌آموز</small>
+        </div>
+        <span class="side-user__chip">والد</span>
+      </div>
+
+      <nav class="side-nav" aria-label="منوی اصلی پنل">
+        <span class="side-nav__label">فضای من</span>
+        <a class="side-link is-active" href="panel.html" aria-current="page">
+          <svg class="ic"><use href="#i-grid"/></svg>
+          داشبورد
+        </a>
+        <a class="side-link" href="#grades">
+          <svg class="ic"><use href="#i-user"/></svg>
+          پرونده دانش‌آموز
+        </a>
+        <a class="side-link" href="#schedule">
+          <svg class="ic"><use href="#i-calendar"/></svg>
+          برنامه هفتگی
+        </a>
+        <a class="side-link" href="#grades">
+          <svg class="ic"><use href="#i-chart"/></svg>
+          کارنامه و نمرات
+        </a>
+        <a class="side-link" href="#attendance">
+          <svg class="ic"><use href="#i-check-circle"/></svg>
+          حضور و غیاب
+        </a>
+        <a class="side-link" href="#">
+          <svg class="ic"><use href="#i-clipboard"/></svg>
+          تکالیف و آزمون‌ها
+        </a>
+        <a class="side-link" href="#payments">
+          <svg class="ic"><use href="#i-wallet"/></svg>
+          پرداخت‌ها
+        </a>
+        <a class="side-link" href="#messages">
+          <svg class="ic"><use href="#i-message"/></svg>
+          پیام‌ها
+          <span class="side-link__badge">۳</span>
+        </a>
+        <a class="side-link" href="#messages">
+          <svg class="ic"><use href="#i-bell"/></svg>
+          اعلانات
+        </a>
+        <a class="side-link" href="#">
+          <svg class="ic"><use href="#i-settings"/></svg>
+          تنظیمات
+        </a>
+      </nav>
+
+      <div class="side-support">
+        <span class="side-support__icon"><svg class="ic"><use href="#i-phone"/></svg></span>
+        <strong>نیاز به پشتیبانی دارید؟</strong>
+        <p>پاسخ‌گویی دوشنبه تا پنجشنبه، ۸ تا ۱۶</p>
+        <a href="tel:+987132363307"><svg class="ic"><use href="#i-phone"/></svg> ۰۷۱-۳۲۳۶۳۳۰۷</a>
+      </div>
+
+      <div class="side-foot">
+        <a href="admin.html"><svg class="ic"><use href="#i-grid"/></svg> پنل مدیریت</a>
+        <a href="index.html"><svg class="ic"><use href="#i-home"/></svg> بازگشت به وب‌سایت</a>
+        <a href="#"><svg class="ic"><use href="#i-logout"/></svg> خروج از حساب</a>
+      </div>
+    </aside>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <!-- main -->
+    <div class="app-main">
+      <header class="topbar">
+        <button class="topbar__menu" type="button" id="sidebarOpen" aria-label="باز کردن منو" aria-expanded="false" aria-controls="sidebar">
+          <svg class="ic"><use href="#i-menu"/></svg>
+        </button>
+
+        <div class="topbar__title">
+          <strong>داشبورد</strong>
+          <span>پنل خانواده</span>
+          <span class="demo-chip">نسخه نمایشی</span>
+        </div>
+
+        <div class="topbar__actions">
+          <label class="topbar__search">
+            <span class="sr-only">جست‌وجو در پنل</span>
+            <svg class="ic"><use href="#i-search"/></svg>
+            <input type="search" placeholder="جست‌وجو در پنل…">
+          </label>
+
+          <div class="notif-wrap">
+            <button class="topbar__icon" type="button" id="notifBtn" aria-label="اعلانات" aria-expanded="false" aria-controls="notifPop">
+              <svg class="ic"><use href="#i-bell"/></svg>
+              <span class="alert-dot" aria-hidden="true"></span>
+            </button>
+            <div class="notif-pop" id="notifPop" aria-hidden="true">
+              <div class="notif-pop__head">
+                <strong>اعلانات جدید</strong>
+                <span>۳ مورد</span>
+              </div>
+              <a class="notif-item" href="#payments">
+                <span class="notif-item__icon"><svg class="ic"><use href="#i-wallet"/></svg></span>
+                <span>
+                  <strong>مهلت پرداخت شهریه آذر</strong>
+                  <small>۳ روز باقی مانده</small>
+                </span>
+              </a>
+              <a class="notif-item" href="#messages">
+                <span class="notif-item__icon"><svg class="ic"><use href="#i-message"/></svg></span>
+                <span>
+                  <strong>پیام جدید از خانم احمدی</strong>
+                  <small>امروز، ۹:۱۲</small>
+                </span>
+              </a>
+              <a class="notif-item" href="#messages">
+                <span class="notif-item__icon"><svg class="ic"><use href="#i-calendar"/></svg></span>
+                <span>
+                  <strong>جلسه اولیا و مربیان</strong>
+                  <small>۲۸ آبان، ساعت ۱۶:۰۰</small>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="topbar__user">
+            <span class="avatar" aria-hidden="true">م</span>
+            <span class="topbar__user-name">
+              <strong>مریم رضایی</strong>
+              <small>والد دانش‌آموز</small>
+            </span>
+          </div>
+        </div>
+      </header>
+
+      <main class="dash">
+        <div class="welcome">
+          <div>
+            <span class="dash__eyebrow">شنبه ۲۴ آبان ۱۴۰۴ • سال تحصیلی ۱۴۰۴–۱۴۰۵</span>
+            <h1>
+              سلام، خانم رضایی
+            </h1>
+            <p>در حال مشاهده پرونده <strong id="childLabel">سارا رضایی — پایه هفتم</strong></p>
+          </div>
+
+          <div class="child-switch" id="childSwitch" aria-label="انتخاب دانش‌آموز">
+            <button class="child is-active" type="button" data-child="sara" aria-pressed="true">
+              <span class="child__avatar" aria-hidden="true">س</span>
+              <span>
+                <strong>سارا رضایی</strong>
+                <small>پایه هفتم</small>
+              </span>
+              <svg class="ic"><use href="#i-check"/></svg>
+            </button>
+            <button class="child" type="button" data-child="amir" aria-pressed="false">
+              <span class="child__avatar" aria-hidden="true">ا</span>
+              <span>
+                <strong>امیرعلی رضایی</strong>
+                <small>پایه چهارم</small>
+              </span>
+              <svg class="ic"><use href="#i-check"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- stats -->
+        <div class="stat-grid">
+          <article class="stat-card">
+            <div class="stat-card__top">
+              <span class="stat-card__label">معدل کل</span>
+              <span class="stat-card__icon"><svg class="ic"><use href="#i-chart"/></svg></span>
+            </div>
+            <div class="stat-card__value" id="statAverage">۱۸٫۷۵</div>
+            <span class="stat-card__trend"><svg class="ic"><use href="#i-trend"/></svg> ۰٫۴۵+ نسبت به آبان</span>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__top">
+              <span class="stat-card__label">حضور در مدرسه</span>
+              <span class="stat-card__icon stat-card__icon--lime"><svg class="ic"><use href="#i-check-circle"/></svg></span>
+            </div>
+            <div class="stat-card__value" id="statAttendance">۹۸٪</div>
+            <span class="stat-card__trend"><svg class="ic"><use href="#i-check"/></svg> ۴۲ روز از ۴۳ روز</span>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__top">
+              <span class="stat-card__label">تکالیف انجام‌شده</span>
+              <span class="stat-card__icon stat-card__icon--sand"><svg class="ic"><use href="#i-clipboard"/></svg></span>
+            </div>
+            <div class="stat-card__value" id="statHomework">۱۲ <small>/ ۱۴</small></div>
+            <span class="stat-card__trend stat-card__trend--coral"><svg class="ic"><use href="#i-clock"/></svg> ۲ تکلیف باقی‌مانده</span>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__top">
+              <span class="stat-card__label">شهریه پرداخت‌شده</span>
+              <span class="stat-card__icon stat-card__icon--coral"><svg class="ic"><use href="#i-wallet"/></svg></span>
+            </div>
+            <div class="stat-card__value" id="statTuition">۷۵٪</div>
+            <span class="stat-card__trend stat-card__trend--coral"><svg class="ic"><use href="#i-clock"/></svg> ۳ روز تا مهلت</span>
+          </article>
+        </div>
+
+        <div class="dash-grid">
+          <!-- today -->
+          <section class="card today-card" aria-labelledby="todayTitle">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">برنامه امروز</span>
+                <h3 id="todayTitle">۳ کلاس پیشرو</h3>
+              </div>
+              <span class="today-date"><svg class="ic"><use href="#i-calendar"/></svg> شنبه ۲۴ آبان</span>
+            </div>
+            <ol class="timeline">
+              <li class="timeline__item is-now">
+                <span class="timeline__time">۸:۰۰</span>
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <span class="timeline__body">
+                  <strong>ریاضی — خانم احمدی</strong>
+                  <span>کلاس ۲۰۳ • زنگ اول</span>
+                </span>
+                <span class="timeline__tag">اکنون</span>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__time">۱۰:۳۰</span>
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <span class="timeline__body">
+                  <strong>آزمون علوم — آقای کریمی</strong>
+                  <span>سالن آزمون • همراه داشتن قلم و خط‌کش</span>
+                </span>
+                <span class="timeline__tag timeline__tag--soft">آزمون</span>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__time">۱۴:۰۰</span>
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <span class="timeline__body">
+                  <strong>کارگاه رباتیک</strong>
+                  <span>کارگاه مهارت • کلاس اختیاری</span>
+                </span>
+                <span class="timeline__tag timeline__tag--soft">اختیاری</span>
+              </li>
+            </ol>
+            <div class="today-card__foot">
+              <div class="today-progress">
+                <div class="today-progress__label"><span>پیشرفت امروز</span><b>۷۲٪</b></div>
+                <div class="bar" aria-hidden="true"><i style="width:72%"></i></div>
+              </div>
+              <a class="card-link" href="#schedule">برنامه کامل <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+            </div>
+          </section>
+
+          <!-- payment -->
+          <section class="card pay-card" id="payments" aria-labelledby="payTitle">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">پرداخت بعدی</span>
+                <h3 id="payTitle">شهریه آذر</h3>
+              </div>
+              <span class="chip chip--coral">۳ روز مانده</span>
+            </div>
+            <div class="pay-amount">۱۲٬۵۰۰٬۰۰۰ <small>تومان</small></div>
+            <div class="pay-meta">
+              <span>مهلت پرداخت: ۳۰ آبان</span>
+              <span><b>۷۵٪</b> پرداخت‌شده</span>
+            </div>
+            <div class="bar bar--lime" aria-hidden="true"><i style="width:75%"></i></div>
+            <button class="btn btn--dark btn--block" type="button" id="payBtn">
+              <span class="dot" aria-hidden="true"></span>
+              پرداخت آنلاین
+            </button>
+            <a class="pay-link" href="#payments">مشاهده صورت‌حساب و سوابق پرداخت</a>
+          </section>
+
+          <!-- chart -->
+          <section class="card chart-card" id="grades" aria-labelledby="chartTitle">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">عملکرد تحصیلی</span>
+                <h3 id="chartTitle">روند معدل سارا</h3>
+              </div>
+              <span class="chip chip--lime"><svg class="ic" style="width:11px;height:11px"><use href="#i-trend"/></svg> میانگین ۱۸٫۲۵</span>
+            </div>
+            <div class="chart-wrap">
+              <svg class="chart" viewBox="0 0 680 230" role="img" aria-label="نمودار روند معدل دانش‌آموز از مهر تا اسفند">
+                <defs>
+                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2a7562" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="#2a7562" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <line x1="40" y1="40" x2="640" y2="40" class="chart__grid"/>
+                <line x1="40" y1="95" x2="640" y2="95" class="chart__grid"/>
+                <line x1="40" y1="150" x2="640" y2="150" class="chart__grid"/>
+                <line x1="40" y1="200" x2="640" y2="200" class="chart__grid chart__grid--dash"/>
+                <line x1="40" y1="40" x2="40" y2="200" class="chart__grid"/>
+                <line x1="160" y1="40" x2="160" y2="200" class="chart__grid"/>
+                <line x1="280" y1="40" x2="280" y2="200" class="chart__grid"/>
+                <line x1="400" y1="40" x2="400" y2="200" class="chart__grid"/>
+                <line x1="520" y1="40" x2="520" y2="200" class="chart__grid"/>
+                <line x1="640" y1="40" x2="640" y2="200" class="chart__grid"/>
+                <path class="chart__area" d="M640 150 L520 128 L400 112 L280 120 L160 85 L40 72 L40 200 L640 200 Z"/>
+                <path class="chart__line" d="M640 150 L520 128 L400 112 L280 120 L160 85 L40 72"/>
+                <circle class="chart__point" cx="640" cy="150" r="4.5"/>
+                <circle class="chart__point" cx="520" cy="128" r="4.5"/>
+                <circle class="chart__point" cx="400" cy="112" r="4.5"/>
+                <circle class="chart__point" cx="280" cy="120" r="4.5"/>
+                <circle class="chart__point" cx="160" cy="85" r="4.5"/>
+                <circle class="chart__point chart__point--last" cx="40" cy="72" r="5.5"/>
+              </svg>
+              <div class="chart-x" aria-hidden="true">
+                <span>مهر</span><span>آبان</span><span>آذر</span><span>دی</span><span>بهمن</span><span>اسفند</span>
+              </div>
+            </div>
+            <div class="chart-foot">
+              <span class="trend"><svg class="ic"><use href="#i-trend"/></svg> ۰٫۴۵+ نسبت به ماه قبل</span>
+              <span>۶ ماه گذشته • ترم جاری</span>
+            </div>
+          </section>
+
+          <!-- attendance -->
+          <section class="card attendance-card" id="attendance" aria-labelledby="attTitle">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">حضور و غیاب</span>
+                <h3 id="attTitle">وضعیت این ترم</h3>
+              </div>
+              <span class="chip chip--mint">ترم جاری</span>
+            </div>
+            <div class="donut-wrap">
+              <div class="donut" style="--p:98" role="img" aria-label="۹۸ درصد حضور">
+                <div class="donut__center"><b>۹۸٪</b><span>حضور</span></div>
+              </div>
+              <ul class="legend">
+                <li><span class="dot" aria-hidden="true"></span> حاضر <b>۴۲ روز</b></li>
+                <li><span class="dot dot--coral" aria-hidden="true"></span> غیبت موجه <b>۱ روز</b></li>
+                <li><span class="dot dot--line" aria-hidden="true"></span> غیبت غیرموجه <b>۰ روز</b></li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- schedule -->
+          <section class="card schedule-card" id="schedule" aria-labelledby="scheduleTitle">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">برنامه هفتگی</span>
+                <h3 id="scheduleTitle">هفته جاری</h3>
+              </div>
+              <a class="card-link" href="#schedule">دریافت PDF <svg class="ic"><use href="#i-download"/></svg></a>
+            </div>
+            <div class="table-wrap">
+              <table class="schedule">
+                <thead>
+                  <tr>
+                    <th scope="col">زنگ</th>
+                    <th scope="col" class="is-today"><span>شنبه</span></th>
+                    <th scope="col">یکشنبه</th>
+                    <th scope="col">دوشنبه</th>
+                    <th scope="col">سه‌شنبه</th>
+                    <th scope="col">چهارشنبه</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>۸:۰۰</td>
+                    <td class="is-today-col"><span class="cell cell--math">ریاضی</span></td>
+                    <td><span class="cell cell--quran">قرآن</span></td>
+                    <td><span class="cell cell--science">علوم</span></td>
+                    <td><span class="cell cell--math">ریاضی</span></td>
+                    <td><span class="cell cell--lit">ادبیات</span></td>
+                  </tr>
+                  <tr>
+                    <td>۱۰:۰۰</td>
+                    <td class="is-today-col"><span class="cell cell--science">علوم</span></td>
+                    <td><span class="cell cell--math">ریاضی</span></td>
+                    <td><span class="cell cell--lit">ادبیات</span></td>
+                    <td><span class="cell cell--en">انگلیسی</span></td>
+                    <td><span class="cell cell--science">علوم</span></td>
+                  </tr>
+                  <tr>
+                    <td>۱۲:۰۰</td>
+                    <td class="is-today-col"><span class="cell cell--lit">ادبیات</span></td>
+                    <td><span class="cell cell--en">انگلیسی</span></td>
+                    <td><span class="cell cell--sport">ورزش</span></td>
+                    <td><span class="cell cell--quran">قرآن</span></td>
+                    <td><span class="cell cell--lit">هنر</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="schedule-foot">
+              <span><span class="dot" aria-hidden="true"></span> امروز، شنبه</span>
+              <span><svg class="ic" style="width:11px;height:11px"><use href="#i-clock"/></svg> آخرین به‌روزرسانی: دیروز، ۱۸:۰۰</span>
+            </div>
+          </section>
+
+          <!-- growth -->
+          <section class="card growth-card" aria-labelledby="growthTitle">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">مسیر رشد</span>
+                <h3 id="growthTitle">نقشه رشد سارا</h3>
+              </div>
+              <span class="chip chip--lime">تربیت محور</span>
+            </div>
+            <div class="growth">
+              <div class="growth__item">
+                <span class="growth__icon"><svg class="ic"><use href="#i-book"/></svg></span>
+                <div class="growth__top"><span>آموزشی</span><b>۸۵٪</b></div>
+                <div class="bar" aria-hidden="true"><i style="width:85%"></i></div>
+              </div>
+              <div class="growth__item growth__item--coral">
+                <span class="growth__icon"><svg class="ic"><use href="#i-heart"/></svg></span>
+                <div class="growth__top"><span>تربیتی</span><b>۷۰٪</b></div>
+                <div class="bar" aria-hidden="true"><i style="width:70%"></i></div>
+              </div>
+              <div class="growth__item growth__item--lime">
+                <span class="growth__icon"><svg class="ic"><use href="#i-star"/></svg></span>
+                <div class="growth__top"><span>مهارتی</span><b>۶۰٪</b></div>
+                <div class="bar" aria-hidden="true"><i style="width:60%"></i></div>
+              </div>
+            </div>
+            <div class="growth__foot">
+              <span class="growth__stars" aria-hidden="true">
+                <svg class="ic ic--fill"><use href="#i-star"/></svg>
+                <svg class="ic ic--fill"><use href="#i-star"/></svg>
+                <svg class="ic ic--fill"><use href="#i-star"/></svg>
+                <svg class="ic is-empty"><use href="#i-star"/></svg>
+                <svg class="ic is-empty"><use href="#i-star"/></svg>
+              </span>
+              <p>۲ نشان تا نشان بعدی</p>
+              <a class="card-link" href="#grades">جزئیات <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+            </div>
+          </section>
+
+          <!-- messages / notices -->
+          <section class="card messages-card" id="messages" aria-labelledby="msgTitle">
+            <div class="card-head card-head--tabs">
+              <div class="tabs" role="tablist" aria-label="پیام‌ها و اعلانات">
+                <button class="tab is-active" type="button" role="tab" id="tabBtnMessages" aria-selected="true" aria-controls="tab-messages" data-tab="messages">
+                  <svg class="ic" style="width:13px;height:13px"><use href="#i-message"/></svg>
+                  پیام‌ها <span class="tab-badge">۳</span>
+                </button>
+                <button class="tab" type="button" role="tab" id="tabBtnNotices" aria-selected="false" aria-controls="tab-notices" data-tab="notices">
+                  <svg class="ic" style="width:13px;height:13px"><use href="#i-bell"/></svg>
+                  اعلانات
+                </button>
+              </div>
+              <a class="card-link" href="#messages">همه <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+            </div>
+
+            <div class="tab-panel is-active" id="tab-messages" role="tabpanel" aria-labelledby="tabBtnMessages">
+              <div class="msg-list">
+                <a class="msg" href="#">
+                  <span class="msg__avatar" aria-hidden="true">ا</span>
+                  <div class="msg__body">
+                    <span class="msg__top"><span class="msg__unread" aria-label="خوانده نشده"></span><strong>خانم احمدی</strong><span>ریاضی • امروز ۹:۱۲</span></span>
+                    <p>نمره آزمون سارا ۱۹ از ۲۰ شد؛ خیلی خوب بود. لطفاً امضای شما را ببینم.</p>
+                  </div>
+                </a>
+                <a class="msg" href="#">
+                  <span class="msg__avatar msg__avatar--coral" aria-hidden="true">ک</span>
+                  <div class="msg__body">
+                    <span class="msg__top"><span class="msg__unread" aria-label="خوانده نشده"></span><strong>آقای کریمی</strong><span>علوم • دیروز</span></span>
+                    <p>برای آزمون فردا، خط‌کش و ماشین‌حساب علمی همراه داشته باشد.</p>
+                  </div>
+                </a>
+                <a class="msg" href="#">
+                  <span class="msg__avatar msg__avatar--sand" aria-hidden="true">د</span>
+                  <div class="msg__body">
+                    <span class="msg__top"><span class="msg__unread" aria-label="خوانده نشده"></span><strong>دفتر مدرسه</strong><span>اداری • دوشنبه</span></span>
+                    <p>یادآوری جلسه اولیا و مربیان، ۲۸ آبان ساعت ۱۶:۰۰ در سالن اجتماعات.</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tab-notices" role="tabpanel" aria-labelledby="tabBtnNotices">
+              <div class="notice">
+                <span class="notice__date"><b>۲۸</b><span>آبان</span></span>
+                <span class="notice__body">
+                  <strong>جلسه اولیا و مربیان</strong>
+                  <span>سالن اجتماعات • ساعت ۱۶:۰۰</span>
+                </span>
+                <span class="chip chip--lime">مهم</span>
+              </div>
+              <div class="notice">
+                <span class="notice__date"><b>۲۵</b><span>آبان</span></span>
+                <span class="notice__body">
+                  <strong>ثبت‌نام اردوی مشهد</strong>
+                  <span>مهلت ثبت‌نام تا پایان روز</span>
+                </span>
+                <span class="chip">اردو</span>
+              </div>
+              <div class="notice">
+                <span class="notice__date"><b>۲۲</b><span>آبان</span></span>
+                <span class="notice__body">
+                  <strong>تغییر ساعت کلاس ورزش</strong>
+                  <span>زنگ ورزش به ۱۰:۰۰ منتقل شد</span>
+                </span>
+                <span class="chip chip--sand">برنامه</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- quick actions -->
+          <section class="card quick-card" aria-labelledby="quickTitle">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">میانبر</span>
+                <h3 id="quickTitle">دسترسی سریع</h3>
+              </div>
+            </div>
+            <div class="quick-grid">
+              <button class="quick" type="button" data-toast="درخواست گواهی اشتغال به تحصیل ثبت شد.">
+                <span class="quick__icon"><svg class="ic"><use href="#i-download"/></svg></span>
+                <span>گواهی اشتغال به تحصیل</span>
+              </button>
+              <button class="quick" type="button" data-toast="درخواست نوبت مشاوره ثبت شد؛ به‌زودی تماس می‌گیریم.">
+                <span class="quick__icon"><svg class="ic"><use href="#i-compass"/></svg></span>
+                <span>نوبت مشاوره</span>
+              </button>
+              <button class="quick" type="button" data-toast="کارنامه ترم در حال آماده‌سازی است.">
+                <span class="quick__icon"><svg class="ic"><use href="#i-clipboard"/></svg></span>
+                <span>کارنامه ترم</span>
+              </button>
+              <a class="quick" href="tel:+987132363307">
+                <span class="quick__icon"><svg class="ic"><use href="#i-phone"/></svg></span>
+                <span>تماس با مدرسه</span>
+              </a>
+            </div>
+            <div class="support-mini">
+              <span class="support-mini__icon"><svg class="ic"><use href="#i-shield"/></svg></span>
+              <div>
+                <strong>پشتیبانی پنل خانواده</strong>
+                <a href="tel:+987132363307">۰۷۱-۳۲۳۶۳۳۰۷</a>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="dash-foot">
+          <span>© ۱۴۰۴ مجتمع آموزشی شهدای رهپویان وصال — نسخه نمایشی پنل</span>
+          <a href="index.html">بازگشت به وب‌سایت مجتمع</a>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg class="ic"><use href="#i-check-circle"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="assets/js/panel.js"></script>
+</body>
+</html>

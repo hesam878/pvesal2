@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پنل مدیریت | مجتمع آموزشی شهدای رهپویان وصال</title>
+  <meta name="description" content="پنل مدیریت مجتمع آموزشی شهدای رهپویان وصال؛ مدیریت محتوای سایت، پیش‌ثبت‌نام‌ها، دانش‌آموزان، کارکنان، مالی و گزارش‌ها.">
+  <meta name="theme-color" content="#0c332b">
+  <link rel="icon" type="image/png" href="assets/img/logo-pvesal.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-pvesal.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/panel.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="panel-body admin-body">
+
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16.2 7.8-2.2 6.2-6.2 2.2 2.2-6.2 6.2-2.2z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4 1.2-7-5-4.9 7-.9L12 2z"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H3v2a4 4 0 0 0 4 4M17 6h4v2a4 4 0 0 1-4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-location" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l2-5.2a8.4 8.4 0 1 1 16-4.3z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><path d="M17 13h.01"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"/><path d="M1 14h6M9 8h6M17 16h6"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 8 5-5 5 5M12 3v12"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/><path d="M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3l-9 9"/><path d="M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4V8z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9 7H5v5h4v5H5M19 7h-4v5h4v5h-4"/></symbol>
+    <symbol id="i-power" viewBox="0 0 24 24"><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/><path d="M12 2v9"/></symbol>
+  </svg>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="منوی پنل مدیریت">
+      <div class="sidebar__top">
+        <a class="brand brand--dark" href="index.html" aria-label="مجتمع آموزشی شهدای رهپویان وصال">
+          <img class="brand__mark" src="assets/img/logo-pvesal.png" alt="" width="44" height="44">
+          <span class="brand__text">
+            <small>مجتمع آموزشی</small>
+            <strong>شهدای رهپویان وصال</strong>
+          </span>
+        </a>
+        <button class="sidebar__close" type="button" id="sidebarClose" aria-label="بستن منو">
+          <svg class="ic"><use href="#i-close"/></svg>
+        </button>
+      </div>
+
+      <div class="side-user">
+        <span class="side-user__avatar" aria-hidden="true">م</span>
+        <div>
+          <strong>مدیر مجتمع</strong>
+          <small>دسترسی کامل</small>
+        </div>
+        <span class="side-user__chip">مدیر</span>
+      </div>
+
+      <nav class="side-nav" aria-label="بخش‌های پنل مدیریت">
+        <span class="side-nav__label">مدیریت مدرسه</span>
+        <a class="side-link is-active" href="#dashboard" data-view="dashboard">
+          <svg class="ic"><use href="#i-grid"/></svg>
+          داشبورد
+        </a>
+        <a class="side-link" href="#applications" data-view="applications">
+          <svg class="ic"><use href="#i-clipboard"/></svg>
+          پیش‌ثبت‌نام‌ها
+          <span class="side-link__badge">۱۲</span>
+        </a>
+        <a class="side-link" href="#students" data-view="students">
+          <svg class="ic"><use href="#i-users"/></svg>
+          دانش‌آموزان
+        </a>
+        <a class="side-link" href="#classes" data-view="classes">
+          <svg class="ic"><use href="#i-calendar"/></svg>
+          کلاس‌ها و برنامه
+        </a>
+        <a class="side-link" href="#staff" data-view="staff">
+          <svg class="ic"><use href="#i-cap"/></svg>
+          کارکنان
+        </a>
+        <a class="side-link" href="#attendance" data-view="attendance">
+          <svg class="ic"><use href="#i-check-circle"/></svg>
+          حضور و غیاب
+        </a>
+        <a class="side-link" href="#finance" data-view="finance">
+          <svg class="ic"><use href="#i-wallet"/></svg>
+          مالی و شهریه
+        </a>
+
+        <span class="side-nav__label">مدیریت سایت</span>
+        <a class="side-link" href="#content" data-view="content">
+          <svg class="ic"><use href="#i-layers"/></svg>
+          محتوای سایت
+        </a>
+        <a class="side-link" href="#news" data-view="news">
+          <svg class="ic"><use href="#i-file"/></svg>
+          اخبار و اطلاعیه‌ها
+        </a>
+        <a class="side-link" href="#messages" data-view="messages">
+          <svg class="ic"><use href="#i-message"/></svg>
+          پیام‌ها
+          <span class="side-link__badge">۵</span>
+        </a>
+        <a class="side-link" href="#reports" data-view="reports">
+          <svg class="ic"><use href="#i-chart"/></svg>
+          گزارش‌ها
+        </a>
+
+        <span class="side-nav__label">سیستم</span>
+        <a class="side-link" href="#settings" data-view="settings">
+          <svg class="ic"><use href="#i-settings"/></svg>
+          تنظیمات
+        </a>
+      </nav>
+
+      <div class="side-support">
+        <span class="side-support__icon"><svg class="ic"><use href="#i-shield"/></svg></span>
+        <strong>نسخهٔ مدیریت</strong>
+        <p>دسترسی مدیر مجتمع — تغییرات به‌صورت نمایشی ثبت می‌شوند.</p>
+        <a href="index.html"><svg class="ic"><use href="#i-external"/></svg> مشاهده وب‌سایت</a>
+      </div>
+
+      <div class="side-foot">
+        <a href="panel.html"><svg class="ic"><use href="#i-users"/></svg> پنل خانواده</a>
+        <a href="index.html"><svg class="ic"><use href="#i-home"/></svg> بازگشت به سایت</a>
+        <a href="#"><svg class="ic"><use href="#i-logout"/></svg> خروج از حساب</a>
+      </div>
+    </aside>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="topbar__menu" type="button" id="sidebarOpen" aria-label="باز کردن منو" aria-expanded="false" aria-controls="sidebar">
+          <svg class="ic"><use href="#i-menu"/></svg>
+        </button>
+
+        <div class="topbar__title">
+          <strong id="pageTitle">داشبورد مدیریت</strong>
+          <span>پنل مدیریت</span>
+          <span class="demo-chip">نسخه نمایشی</span>
+        </div>
+
+        <div class="topbar__actions">
+          <label class="topbar__search admin-global-search">
+            <span class="sr-only">جست‌وجو در پنل</span>
+            <svg class="ic"><use href="#i-search"/></svg>
+            <input type="search" id="globalSearch" placeholder="جست‌وجوی نام، کد یا شماره…">
+          </label>
+
+          <div class="notif-wrap">
+            <button class="topbar__icon" type="button" id="notifBtn" aria-label="اعلانات" aria-expanded="false" aria-controls="notifPop">
+              <svg class="ic"><use href="#i-bell"/></svg>
+              <span class="alert-dot" aria-hidden="true"></span>
+            </button>
+            <div class="notif-pop" id="notifPop" aria-hidden="true">
+              <div class="notif-pop__head">
+                <strong>اعلانات مدیریت</strong>
+                <span>۴ مورد</span>
+              </div>
+              <a class="notif-item" href="#applications" data-view="applications">
+                <span class="notif-item__icon"><svg class="ic"><use href="#i-clipboard"/></svg></span>
+                <span>
+                  <strong>۴ پیش‌ثبت‌نام جدید</strong>
+                  <small>نیازمند بررسی امروز</small>
+                </span>
+              </a>
+              <a class="notif-item" href="#finance" data-view="finance">
+                <span class="notif-item__icon"><svg class="ic"><use href="#i-wallet"/></svg></span>
+                <span>
+                  <strong>۲ پرداخت معوق</strong>
+                  <small>سررسید گذشته</small>
+                </span>
+              </a>
+              <a class="notif-item" href="#messages" data-view="messages">
+                <span class="notif-item__icon"><svg class="ic"><use href="#i-message"/></svg></span>
+                <span>
+                  <strong>پیام جدید از ولی دانش‌آموز</strong>
+                  <small>امروز، ۱۰:۲۴</small>
+                </span>
+              </a>
+              <a class="notif-item" href="#content" data-view="content">
+                <span class="notif-item__icon"><svg class="ic"><use href="#i-layers"/></svg></span>
+                <span>
+                  <strong>بازبینی صفحه ارتباط با مدیر</strong>
+                  <small>محتوای جدید ذخیره نشده</small>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="topbar__user">
+            <span class="avatar" aria-hidden="true">م</span>
+            <span class="topbar__user-name">
+              <strong>مدیر مجتمع</strong>
+              <small>دسترسی کامل</small>
+            </span>
+          </div>
+        </div>
+      </header>
+
+      <main class="dash admin-dash">
+        <!-- ================= DASHBOARD ================= -->
+        <section class="admin-view is-active" id="view-dashboard" aria-label="داشبورد مدیریت">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">شنبه ۲۴ آبان ۱۴۰۴ • سال تحصیلی ۱۴۰۵–۱۴۰۶</span>
+              <h1 class="admin-title">داشبورد مدیریت</h1>
+              <p class="admin-sub">نمای کلی پذیرش، دانش‌آموزان، ظرفیت کلاس‌ها و وضعیت مالی مجتمع.</p>
+            </div>
+            <div class="admin-head__actions">
+              <a class="btn btn--ghost btn--sm" href="#applications" data-view="applications">
+                <svg class="ic"><use href="#i-clipboard"/></svg>
+                بررسی پیش‌ثبت‌نام‌ها
+              </a>
+              <button class="btn btn--dark btn--sm" type="button" data-modal="application">
+                <span class="dot" aria-hidden="true"></span>
+                ثبت پیش‌ثبت‌نام
+              </button>
+            </div>
+          </div>
+
+          <div class="stat-grid admin-stats">
+            <article class="stat-card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">پیش‌ثبت‌نام جدید</span>
+                <span class="stat-card__icon stat-card__icon--lime"><svg class="ic"><use href="#i-clipboard"/></svg></span>
+              </div>
+              <div class="stat-card__value">۱۲</div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-trend"/></svg> ۴ مورد امروز</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">دانش‌آموزان فعال</span>
+                <span class="stat-card__icon"><svg class="ic"><use href="#i-users"/></svg></span>
+              </div>
+              <div class="stat-card__value">۸۴۶</div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-trend"/></svg> ۲۶ نفر بیشتر از مهر</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">ظرفیت تکمیل‌شده</span>
+                <span class="stat-card__icon stat-card__icon--sand"><svg class="ic"><use href="#i-cap"/></svg></span>
+              </div>
+              <div class="stat-card__value">۷۸٪</div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-trend"/></svg> ۳ کلاس نزدیک تکمیل</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top">
+                <span class="stat-card__label">وصول شهریه آذر</span>
+                <span class="stat-card__icon stat-card__icon--coral"><svg class="ic"><use href="#i-wallet"/></svg></span>
+              </div>
+              <div class="stat-card__value">۹۲٪</div>
+              <span class="stat-card__trend stat-card__trend--coral"><svg class="ic"><use href="#i-clock"/></svg> ۲ پرداخت معوق</span>
+            </article>
+          </div>
+
+          <div class="admin-grid admin-grid--dash">
+            <section class="card admin-span-8" aria-labelledby="regChartTitle">
+              <div class="card-head">
+                <div>
+                  <span class="card-kicker">آمار پذیرش</span>
+                  <h3 id="regChartTitle">روند پیش‌ثبت‌نام شش ماه گذشته</h3>
+                </div>
+                <span class="chip chip--lime"><svg class="ic" style="width:11px;height:11px"><use href="#i-trend"/></svg> رشد ۱۸٪</span>
+              </div>
+              <div class="bars" role="img" aria-label="نمودار پیش‌ثبت‌نام از خرداد تا آبان">
+                <div class="bars__col"><span class="bars__value">۲۴</span><span class="bars__bar" style="--v:36%"></span><b>خرداد</b></div>
+                <div class="bars__col"><span class="bars__value">۳۱</span><span class="bars__bar" style="--v:46%"></span><b>تیر</b></div>
+                <div class="bars__col"><span class="bars__value">۴۸</span><span class="bars__bar" style="--v:68%"></span><b>مرداد</b></div>
+                <div class="bars__col"><span class="bars__value">۵۶</span><span class="bars__bar" style="--v:78%"></span><b>شهریور</b></div>
+                <div class="bars__col"><span class="bars__value">۳۹</span><span class="bars__bar" style="--v:56%"></span><b>مهر</b></div>
+                <div class="bars__col"><span class="bars__value">۶۴</span><span class="bars__bar bars__bar--on" style="--v:92%"></span><b>آبان</b></div>
+              </div>
+              <div class="admin-foot">
+                <span>مجموع ۲۶۲ درخواست در بازه</span>
+                <a class="card-link" href="#applications" data-view="applications">مشاهده همه <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+              </div>
+            </section>
+
+            <section class="card admin-span-4" aria-labelledby="distTitle">
+              <div class="card-head">
+                <div>
+                  <span class="card-kicker">ترکیب دانش‌آموزان</span>
+                  <h3 id="distTitle">توزیع در مقاطع</h3>
+                </div>
+              </div>
+              <div class="donut-row">
+                <div class="donut donut--multi" style="--p1:38%;--p2:64%;--p3:88%" role="img" aria-label="توزیع مقاطع">
+                  <div class="donut__center"><b>۸۴۶</b><span>دانش‌آموز</span></div>
+                </div>
+                <ul class="legend">
+                  <li><span class="dot" aria-hidden="true"></span> دبستان <b>۳۲۱</b></li>
+                  <li><span class="dot dot--coral" aria-hidden="true"></span> متوسطه اول <b>۲۲۰</b></li>
+                  <li><span class="dot" style="background:#b8c6b4" aria-hidden="true"></span> متوسطه دوم <b>۲۰۱</b></li>
+                  <li><span class="dot" style="background:var(--sand)" aria-hidden="true"></span> پیش‌دبستانی <b>۱۰۴</b></li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="card admin-span-7" aria-labelledby="latestAppsTitle">
+              <div class="card-head">
+                <div>
+                  <span class="card-kicker">پذیرش</span>
+                  <h3 id="latestAppsTitle">آخرین پیش‌ثبت‌نام‌ها</h3>
+                </div>
+                <a class="card-link" href="#applications" data-view="applications">همه <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+              </div>
+              <ul class="mini-list">
+                <li>
+                  <span class="avatar avatar--sm" aria-hidden="true">س</span>
+                  <span class="mini-list__body"><strong>سارا رضایی</strong><small>پایه هفتم • دخترانه • امروز</small></span>
+                  <span class="status status--new">جدید</span>
+                </li>
+                <li>
+                  <span class="avatar avatar--sm avatar--coral" aria-hidden="true">م</span>
+                  <span class="mini-list__body"><strong>محمدطه کریمی</strong><small>دهم تجربی • پسرانه • امروز</small></span>
+                  <span class="status status--review">در بررسی</span>
+                </li>
+                <li>
+                  <span class="avatar avatar--sm" aria-hidden="true">ف</span>
+                  <span class="mini-list__body"><strong>فاطمه احمدی</strong><small>پیش‌دبستانی • دخترانه • دیروز</small></span>
+                  <span class="status status--new">جدید</span>
+                </li>
+                <li>
+                  <span class="avatar avatar--sm" aria-hidden="true">ا</span>
+                  <span class="mini-list__body"><strong>امیرحسین نوری</strong><small>یازدهم ریاضی • پسرانه • دیروز</small></span>
+                  <span class="status status--review">در بررسی</span>
+                </li>
+                <li>
+                  <span class="avatar avatar--sm" aria-hidden="true">ع</span>
+                  <span class="mini-list__body"><strong>علی صادقی</strong><small>پایه اول • پسرانه • ۲ روز پیش</small></span>
+                  <span class="status status--ok">تأییدشده</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="card admin-span-5" aria-labelledby="tasksTitle">
+              <div class="card-head">
+                <div>
+                  <span class="card-kicker">پیگیری</span>
+                  <h3 id="tasksTitle">کارهای امروز</h3>
+                </div>
+                <span class="chip">۴ مورد</span>
+              </div>
+              <ul class="checklist">
+                <li><label><input type="checkbox" checked> <span>بررسی ۴ پیش‌ثبت‌نام جدید</span></label></li>
+                <li><label><input type="checkbox"> <span>تأیید حضور و غیاب کلاس هفتم الف</span></label></li>
+                <li><label><input type="checkbox"> <span>ارسال اطلاعیه جلسه اولیا و مربیان</span></label></li>
+                <li><label><input type="checkbox"> <span>بازبینی صفحه ارتباط با مدیر</span></label></li>
+              </ul>
+              <div class="admin-foot">
+                <span>۳ کار باقی‌مانده</span>
+                <a class="card-link" href="#reports" data-view="reports">گزارش روز <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+              </div>
+            </section>
+
+            <section class="card admin-span-12" aria-labelledby="capacityTitle">
+              <div class="card-head">
+                <div>
+                  <span class="card-kicker">ظرفیت</span>
+                  <h3 id="capacityTitle">وضعیت ظرفیت کلاس‌های فعال</h3>
+                </div>
+                <a class="card-link" href="#classes" data-view="classes">مدیریت کلاس‌ها <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+              </div>
+              <div class="capacity-grid">
+                <div class="capacity">
+                  <div class="capacity__top"><span>هفتم الف</span><b>۲۸ / ۳۲</b></div>
+                  <div class="bar" aria-hidden="true"><i style="width:88%"></i></div>
+                  <small>دخترانه • خانم احمدی</small>
+                </div>
+                <div class="capacity">
+                  <div class="capacity__top"><span>دهم تجربی ۱</span><b>۲۴ / ۳۰</b></div>
+                  <div class="bar" aria-hidden="true"><i style="width:80%"></i></div>
+                  <small>پسرانه • آقای کریمی</small>
+                </div>
+                <div class="capacity">
+                  <div class="capacity__top"><span>چهارم ب</span><b>۳۰ / ۳۲</b></div>
+                  <div class="bar bar--coral" aria-hidden="true"><i style="width:94%"></i></div>
+                  <small>پسرانه • خانم صادقی</small>
+                </div>
+                <div class="capacity">
+                  <div class="capacity__top"><span>پیش‌دبستانی شاپرک</span><b>۱۸ / ۲۰</b></div>
+                  <div class="bar bar--coral" aria-hidden="true"><i style="width:90%"></i></div>
+                  <small>دخترانه • خانم موسوی</small>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ================= APPLICATIONS ================= -->
+        <section class="admin-view" id="view-applications" aria-label="مدیریت پیش‌ثبت‌نام‌ها">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">پذیرش سال تحصیلی ۱۴۰۵–۱۴۰۶</span>
+              <h1 class="admin-title">پیش‌ثبت‌نام‌ها</h1>
+              <p class="admin-sub">درخواست‌های ثبت‌شده از فرم سایت را بررسی، تأیید یا رد کنید.</p>
+            </div>
+            <div class="admin-head__actions">
+              <button class="btn btn--ghost btn--sm" type="button" data-export="applications">
+                <svg class="ic"><use href="#i-download"/></svg>
+                خروجی اکسل
+              </button>
+              <button class="btn btn--dark btn--sm" type="button" data-modal="application">
+                <span class="dot" aria-hidden="true"></span>
+                پیش‌ثبت‌نام جدید
+              </button>
+            </div>
+          </div>
+
+          <div class="card data-card">
+            <div class="toolbar">
+              <div class="segmented" data-filter-group="applications">
+                <button type="button" class="seg is-active" data-status-filter="all">همه <span>۱۲</span></button>
+                <button type="button" class="seg" data-status-filter="new">جدید <span>۵</span></button>
+                <button type="button" class="seg" data-status-filter="review">در بررسی <span>۳</span></button>
+                <button type="button" class="seg" data-status-filter="ok">تأییدشده <span>۳</span></button>
+                <button type="button" class="seg" data-status-filter="no">ردشده <span>۱</span></button>
+              </div>
+              <div class="toolbar__spacer"></div>
+              <select class="select-mini" data-select-filter="level" aria-label="فیلتر مقطع">
+                <option value="all">همه مقاطع</option>
+                <option>پیش‌دبستانی</option>
+                <option>دبستان</option>
+                <option>متوسطه اول</option>
+                <option>متوسطه دوم</option>
+              </select>
+              <select class="select-mini" data-select-filter="branch" aria-label="فیلتر شعبه">
+                <option value="all">همه شعبه‌ها</option>
+                <option value="boys">پسرانه</option>
+                <option value="girls">دخترانه</option>
+              </select>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table" data-table="applications">
+                <thead>
+                  <tr>
+                    <th scope="col">دانش‌آموز</th>
+                    <th scope="col">مقطع</th>
+                    <th scope="col">شعبه</th>
+                    <th scope="col">ولی</th>
+                    <th scope="col">تماس</th>
+                    <th scope="col">تاریخ</th>
+                    <th scope="col">وضعیت</th>
+                    <th scope="col" class="th-actions">عملیات</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="new" data-level="متوسطه اول" data-branch="girls">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">س</span><span><strong>سارا رضایی</strong><small>پایه هفتم</small></span></span></td>
+                    <td>متوسطه اول</td>
+                    <td>دخترانه</td>
+                    <td>مریم رضایی</td>
+                    <td class="num">۰۹۱۲۳۴۵۶۷۸۹</td>
+                    <td>۱۴۰۴/۰۸/۲۴</td>
+                    <td><span class="status status--new">جدید</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="ok" data-level="دبستان" data-branch="boys">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ا</span><span><strong>امیرعلی رضایی</strong><small>پایه چهارم</small></span></span></td>
+                    <td>دبستان</td>
+                    <td>پسرانه</td>
+                    <td>مریم رضایی</td>
+                    <td class="num">۰۹۱۲۳۴۵۶۷۸۹</td>
+                    <td>۱۴۰۴/۰۸/۲۳</td>
+                    <td><span class="status status--ok">تأییدشده</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="review" data-level="متوسطه دوم" data-branch="boys">
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">م</span><span><strong>محمدطه کریمی</strong><small>دهم تجربی</small></span></span></td>
+                    <td>متوسطه دوم</td>
+                    <td>پسرانه</td>
+                    <td>حسین کریمی</td>
+                    <td class="num">۰۹۱۷۱۲۳۴۵۶۷</td>
+                    <td>۱۴۰۴/۰۸/۲۳</td>
+                    <td><span class="status status--review">در بررسی</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="new" data-level="پیش‌دبستانی" data-branch="girls">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ف</span><span><strong>فاطمه احمدی</strong><small>پیش‌دبستانی</small></span></span></td>
+                    <td>پیش‌دبستانی</td>
+                    <td>دخترانه</td>
+                    <td>زهرا احمدی</td>
+                    <td class="num">۰۹۱۸۲۲۳۳۴۴۵</td>
+                    <td>۱۴۰۴/۰۸/۲۲</td>
+                    <td><span class="status status--new">جدید</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="ok" data-level="دبستان" data-branch="boys">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ع</span><span><strong>علی صادقی</strong><small>پایه اول</small></span></span></td>
+                    <td>دبستان</td>
+                    <td>پسرانه</td>
+                    <td>رضا صادقی</td>
+                    <td class="num">۰۹۱۳۴۵۶۷۸۹۰</td>
+                    <td>۱۴۰۴/۰۸/۲۱</td>
+                    <td><span class="status status--ok">تأییدشده</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="no" data-level="متوسطه اول" data-branch="girls">
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">ن</span><span><strong>نگار موسوی</strong><small>پایه هشتم</small></span></span></td>
+                    <td>متوسطه اول</td>
+                    <td>دخترانه</td>
+                    <td>سمیرا موسوی</td>
+                    <td class="num">۰۹۳۵۶۷۸۹۰۱۲</td>
+                    <td>۱۴۰۴/۰۸/۲۰</td>
+                    <td><span class="status status--no">ردشده</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="review" data-level="متوسطه دوم" data-branch="boys">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ا</span><span><strong>امیرحسین نوری</strong><small>یازدهم ریاضی</small></span></span></td>
+                    <td>متوسطه دوم</td>
+                    <td>پسرانه</td>
+                    <td>اکبر نوری</td>
+                    <td class="num">۰۹۱۷۹۸۷۶۵۴۳</td>
+                    <td>۱۴۰۴/۰۸/۲۰</td>
+                    <td><span class="status status--review">در بررسی</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="new" data-level="دبستان" data-branch="girls">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ز</span><span><strong>زینب حسینی</strong><small>پایه ششم</small></span></span></td>
+                    <td>دبستان</td>
+                    <td>دخترانه</td>
+                    <td>مریم حسینی</td>
+                    <td class="num">۰۹۱۲۸۸۷۷۶۶۵</td>
+                    <td>۱۴۰۴/۰۸/۱۹</td>
+                    <td><span class="status status--new">جدید</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="ok" data-level="متوسطه اول" data-branch="boys">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">م</span><span><strong>محمدامین جعفری</strong><small>پایه نهم</small></span></span></td>
+                    <td>متوسطه اول</td>
+                    <td>پسرانه</td>
+                    <td>علی جعفری</td>
+                    <td class="num">۰۹۱۲۴۴۵۵۶۶۷</td>
+                    <td>۱۴۰۴/۰۸/۱۸</td>
+                    <td><span class="status status--ok">تأییدشده</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="new" data-level="دبستان" data-branch="girls">
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">ک</span><span><strong>کوثر رحیمی</strong><small>پایه دوم</small></span></span></td>
+                    <td>دبستان</td>
+                    <td>دخترانه</td>
+                    <td>نرگس رحیمی</td>
+                    <td class="num">۰۹۱۷۵۵۶۶۷۷۸</td>
+                    <td>۱۴۰۴/۰۸/۱۸</td>
+                    <td><span class="status status--new">جدید</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="review" data-level="متوسطه دوم" data-branch="boys">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ط</span><span><strong>طاها شریفی</strong><small>دوازدهم انسانی</small></span></span></td>
+                    <td>متوسطه دوم</td>
+                    <td>پسرانه</td>
+                    <td>مجید شریفی</td>
+                    <td class="num">۰۹۱۲۳۳۴۴۵۵۶</td>
+                    <td>۱۴۰۴/۰۸/۱۷</td>
+                    <td><span class="status status--review">در بررسی</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                  <tr data-status="new" data-level="دبستان" data-branch="girls">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ی</span><span><strong>یاسمن قاسمی</strong><small>پایه پنجم</small></span></span></td>
+                    <td>دبستان</td>
+                    <td>دخترانه</td>
+                    <td>لیلا قاسمی</td>
+                    <td class="num">۰۹۱۸۹۹۸۸۷۷۶</td>
+                    <td>۱۴۰۴/۰۸/۱۶</td>
+                    <td><span class="status status--new">جدید</span></td>
+                    <td class="td-actions">
+                      <button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button>
+                      <button class="icon-mini icon-mini--ok" type="button" data-action="ok" aria-label="تأیید"><svg class="ic"><use href="#i-check"/></svg></button>
+                      <button class="icon-mini icon-mini--no" type="button" data-action="no" aria-label="رد"><svg class="ic"><use href="#i-close"/></svg></button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-foot">
+              <span class="table-foot__info">نمایش ۱ تا ۱۲ از ۱۲ درخواست</span>
+              <div class="pager" aria-label="صفحه‌بندی">
+                <button type="button" class="pager__btn" disabled aria-label="صفحه قبل"><svg class="ic" style="transform:rotate(180deg)"><use href="#i-arrow-left"/></svg></button>
+                <button type="button" class="pager__btn is-active">۱</button>
+                <button type="button" class="pager__btn">۲</button>
+                <button type="button" class="pager__btn" aria-label="صفحه بعد"><svg class="ic"><use href="#i-arrow-left"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= STUDENTS ================= -->
+        <section class="admin-view" id="view-students" aria-label="مدیریت دانش‌آموزان">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">پرونده‌های تحصیلی</span>
+              <h1 class="admin-title">دانش‌آموزان</h1>
+              <p class="admin-sub">پرونده، کلاس و وضعیت شهریهٔ دانش‌آموزان ثبت‌نام‌شده.</p>
+            </div>
+            <div class="admin-head__actions">
+              <button class="btn btn--ghost btn--sm" type="button" data-export="students">
+                <svg class="ic"><use href="#i-download"/></svg>
+                خروجی
+              </button>
+              <button class="btn btn--dark btn--sm" type="button" data-modal="student">
+                <span class="dot" aria-hidden="true"></span>
+                دانش‌آموز جدید
+              </button>
+            </div>
+          </div>
+
+          <div class="card data-card">
+            <div class="toolbar">
+              <div class="segmented" data-filter-group="students">
+                <button type="button" class="seg is-active" data-status-filter="all">همه <span>۸</span></button>
+                <button type="button" class="seg" data-status-filter="ok">شهریه تسویه</button>
+                <button type="button" class="seg" data-status-filter="review">قسط باقی‌مانده</button>
+                <button type="button" class="seg" data-status-filter="no">معوق</button>
+              </div>
+              <div class="toolbar__spacer"></div>
+              <select class="select-mini" data-select-filter="level" aria-label="فیلتر مقطع">
+                <option value="all">همه مقاطع</option>
+                <option>پیش‌دبستانی</option>
+                <option>دبستان</option>
+                <option>متوسطه اول</option>
+                <option>متوسطه دوم</option>
+              </select>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table" data-table="students">
+                <thead>
+                  <tr>
+                    <th scope="col">دانش‌آموز</th>
+                    <th scope="col">کد</th>
+                    <th scope="col">مقطع</th>
+                    <th scope="col">کلاس</th>
+                    <th scope="col">ولی</th>
+                    <th scope="col">شهریه</th>
+                    <th scope="col" class="th-actions">عملیات</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="ok" data-level="متوسطه اول">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">س</span><span><strong>سارا رضایی</strong><small>دخترانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۱۲۳</td>
+                    <td>متوسطه اول</td>
+                    <td>هفتم الف</td>
+                    <td>مریم رضایی</td>
+                    <td><span class="status status--ok">تسویه‌شده</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok" data-level="دبستان">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ا</span><span><strong>امیرعلی رضایی</strong><small>پسرانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۱۲۴</td>
+                    <td>دبستان</td>
+                    <td>چهارم ب</td>
+                    <td>مریم رضایی</td>
+                    <td><span class="status status--ok">تسویه‌شده</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="review" data-level="متوسطه دوم">
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">م</span><span><strong>محمدطه کریمی</strong><small>پسرانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۲۱۸</td>
+                    <td>متوسطه دوم</td>
+                    <td>دهم تجربی ۱</td>
+                    <td>حسین کریمی</td>
+                    <td><span class="status status--review">۲ قسط مانده</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok" data-level="پیش‌دبستانی">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ف</span><span><strong>فاطمه احمدی</strong><small>دخترانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۰۰۷</td>
+                    <td>پیش‌دبستانی</td>
+                    <td>شاپرک</td>
+                    <td>زهرا احمدی</td>
+                    <td><span class="status status--ok">تسویه‌شده</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="review" data-level="دبستان">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ع</span><span><strong>علی صادقی</strong><small>پسرانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۰۹۲</td>
+                    <td>دبستان</td>
+                    <td>اول الف</td>
+                    <td>رضا صادقی</td>
+                    <td><span class="status status--review">۱ قسط مانده</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok" data-level="متوسطه اول">
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">ن</span><span><strong>نگار موسوی</strong><small>دخترانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۱۵۶</td>
+                    <td>متوسطه اول</td>
+                    <td>هشتم ب</td>
+                    <td>سمیرا موسوی</td>
+                    <td><span class="status status--ok">تسویه‌شده</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="no" data-level="متوسطه دوم">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ا</span><span><strong>امیرحسین نوری</strong><small>پسرانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۲۷۱</td>
+                    <td>متوسطه دوم</td>
+                    <td>یازدهم ریاضی</td>
+                    <td>اکبر نوری</td>
+                    <td><span class="status status--no">معوق</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok" data-level="دبستان">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ز</span><span><strong>زینب حسینی</strong><small>دخترانه</small></span></span></td>
+                    <td class="num">۱۴۰۴۱۰۴</td>
+                    <td>دبستان</td>
+                    <td>ششم الف</td>
+                    <td>مریم حسینی</td>
+                    <td><span class="status status--ok">تسویه‌شده</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="پرونده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-foot">
+              <span class="table-foot__info">۸۴۶ دانش‌آموز فعال — نمایش نمونه</span>
+              <span class="chip">آخرین به‌روزرسانی: امروز ۱۰:۳۰</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= CLASSES ================= -->
+        <section class="admin-view" id="view-classes" aria-label="کلاس‌ها و برنامه">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">سال تحصیلی ۱۴۰۵–۱۴۰۶</span>
+              <h1 class="admin-title">کلاس‌ها و برنامه</h1>
+              <p class="admin-sub">ظرفیت، معلم و برنامهٔ هفتگی کلاس‌ها را مدیریت کنید.</p>
+            </div>
+            <button class="btn btn--dark btn--sm" type="button" data-modal="class">
+              <span class="dot" aria-hidden="true"></span>
+              کلاس جدید
+            </button>
+          </div>
+
+          <div class="class-grid">
+            <article class="class-card">
+              <div class="class-card__top">
+                <span class="class-card__icon"><svg class="ic"><use href="#i-book"/></svg></span>
+                <span class="status status--ok">فعال</span>
+              </div>
+              <h3>هفتم الف</h3>
+              <p>متوسطه اول • دخترانه</p>
+              <div class="class-card__meta"><span>خانم احمدی</span><span>کلاس ۱۰۲</span></div>
+              <div class="class-card__cap"><span>ظرفیت</span><b>۲۸ / ۳۲</b></div>
+              <div class="bar" aria-hidden="true"><i style="width:88%"></i></div>
+              <div class="class-card__days"><span>شنبه</span><span>دوشنبه</span><span>چهارشنبه</span></div>
+              <div class="class-card__actions">
+                <button class="btn btn--ghost btn--sm" type="button" data-toast="برنامه هفتگی کلاس هفتم الف باز شد.">برنامه</button>
+                <button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button>
+              </div>
+            </article>
+
+            <article class="class-card">
+              <div class="class-card__top">
+                <span class="class-card__icon class-card__icon--coral"><svg class="ic"><use href="#i-flask"/></svg></span>
+                <span class="status status--ok">فعال</span>
+              </div>
+              <h3>دهم تجربی ۱</h3>
+              <p>متوسطه دوم • پسرانه</p>
+              <div class="class-card__meta"><span>آقای کریمی</span><span>آزمایشگاه</span></div>
+              <div class="class-card__cap"><span>ظرفیت</span><b>۲۴ / ۳۰</b></div>
+              <div class="bar" aria-hidden="true"><i style="width:80%"></i></div>
+              <div class="class-card__days"><span>یکشنبه</span><span>سه‌شنبه</span></div>
+              <div class="class-card__actions">
+                <button class="btn btn--ghost btn--sm" type="button" data-toast="برنامه هفتگی کلاس دهم تجربی باز شد.">برنامه</button>
+                <button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button>
+              </div>
+            </article>
+
+            <article class="class-card">
+              <div class="class-card__top">
+                <span class="class-card__icon"><svg class="ic"><use href="#i-heart"/></svg></span>
+                <span class="status status--ok">فعال</span>
+              </div>
+              <h3>پیش‌دبستانی شاپرک</h3>
+              <p>پیش‌دبستانی • دخترانه</p>
+              <div class="class-card__meta"><span>خانم موسوی</span><span>اتاق بازی</span></div>
+              <div class="class-card__cap"><span>ظرفیت</span><b>۱۸ / ۲۰</b></div>
+              <div class="bar bar--coral" aria-hidden="true"><i style="width:90%"></i></div>
+              <div class="class-card__days"><span>شنبه تا چهارشنبه</span></div>
+              <div class="class-card__actions">
+                <button class="btn btn--ghost btn--sm" type="button" data-toast="برنامه هفتگی پیش‌دبستانی باز شد.">برنامه</button>
+                <button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button>
+              </div>
+            </article>
+
+            <article class="class-card">
+              <div class="class-card__top">
+                <span class="class-card__icon"><svg class="ic"><use href="#i-book"/></svg></span>
+                <span class="status status--review">نزدیک تکمیل</span>
+              </div>
+              <h3>چهارم ب</h3>
+              <p>دبستان • پسرانه</p>
+              <div class="class-card__meta"><span>خانم صادقی</span><span>کلاس ۲۰۴</span></div>
+              <div class="class-card__cap"><span>ظرفیت</span><b>۳۰ / ۳۲</b></div>
+              <div class="bar bar--coral" aria-hidden="true"><i style="width:94%"></i></div>
+              <div class="class-card__days"><span>شنبه تا چهارشنبه</span></div>
+              <div class="class-card__actions">
+                <button class="btn btn--ghost btn--sm" type="button" data-toast="برنامه هفتگی پایه چهارم باز شد.">برنامه</button>
+                <button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button>
+              </div>
+            </article>
+
+            <article class="class-card">
+              <div class="class-card__top">
+                <span class="class-card__icon"><svg class="ic"><use href="#i-compass"/></svg></span>
+                <span class="status status--ok">فعال</span>
+              </div>
+              <h3>هشتم ب</h3>
+              <p>متوسطه اول • دخترانه</p>
+              <div class="class-card__meta"><span>خانم رحیمی</span><span>کلاس ۲۰۷</span></div>
+              <div class="class-card__cap"><span>ظرفیت</span><b>۲۶ / ۳۰</b></div>
+              <div class="bar" aria-hidden="true"><i style="width:87%"></i></div>
+              <div class="class-card__days"><span>یکشنبه</span><span>سه‌شنبه</span><span>چهارشنبه</span></div>
+              <div class="class-card__actions">
+                <button class="btn btn--ghost btn--sm" type="button" data-toast="برنامه هفتگی کلاس هشتم ب باز شد.">برنامه</button>
+                <button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button>
+              </div>
+            </article>
+
+            <article class="class-card class-card--add">
+              <button type="button" class="class-add" data-modal="class">
+                <svg class="ic"><use href="#i-plus"/></svg>
+                <strong>کلاس جدید</strong>
+                <span>تعریف کلاس، معلم و ظرفیت</span>
+              </button>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= STAFF ================= -->
+        <section class="admin-view" id="view-staff" aria-label="مدیریت کارکنان">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">همکاران آموزشی و اداری</span>
+              <h1 class="admin-title">کارکنان</h1>
+              <p class="admin-sub">دبیران، آموزگاران و کادر اداری؛ وضعیت همکاری و اطلاعات تماس.</p>
+            </div>
+            <button class="btn btn--dark btn--sm" type="button" data-modal="staff">
+              <span class="dot" aria-hidden="true"></span>
+              افزودن همکار
+            </button>
+          </div>
+
+          <div class="card data-card">
+            <div class="toolbar">
+              <div class="segmented" data-filter-group="staff">
+                <button type="button" class="seg is-active" data-status-filter="all">همه <span>۶</span></button>
+                <button type="button" class="seg" data-status-filter="ok">فعال</button>
+                <button type="button" class="seg" data-status-filter="review">مرخصی</button>
+              </div>
+              <div class="toolbar__spacer"></div>
+              <label class="search-field">
+                <svg class="ic"><use href="#i-search"/></svg>
+                <input type="search" data-search="staff" placeholder="جست‌وجوی نام یا درس…">
+              </label>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table" data-table="staff">
+                <thead>
+                  <tr>
+                    <th scope="col">همکار</th>
+                    <th scope="col">سمت</th>
+                    <th scope="col">درس / حوزه</th>
+                    <th scope="col">تماس</th>
+                    <th scope="col">وضعیت</th>
+                    <th scope="col" class="th-actions">عملیات</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="ok">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ا</span><span><strong>خانم احمدی</strong><small>کد پرسنلی ۱۰۲۴</small></span></span></td>
+                    <td>دبیر</td>
+                    <td>ریاضی — متوسطه اول</td>
+                    <td class="num">۰۹۱۲۱۱۱۲۲۳۳</td>
+                    <td><span class="status status--ok">فعال</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok">
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">ک</span><span><strong>آقای کریمی</strong><small>کد پرسنلی ۱۰۹۱</small></span></span></td>
+                    <td>دبیر</td>
+                    <td>علوم تجربی — متوسطه دوم</td>
+                    <td class="num">۰۹۱۷۲۲۳۳۴۴۵</td>
+                    <td><span class="status status--ok">فعال</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">م</span><span><strong>خانم موسوی</strong><small>کد پرسنلی ۱۱۳۰</small></span></span></td>
+                    <td>مربی</td>
+                    <td>پیش‌دبستانی</td>
+                    <td class="num">۰۹۱۸۳۳۴۴۵۵۶</td>
+                    <td><span class="status status--ok">فعال</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ص</span><span><strong>خانم صادقی</strong><small>کد پرسنلی ۱۱۴۵</small></span></span></td>
+                    <td>آموزگار</td>
+                    <td>پایه چهارم — دبستان</td>
+                    <td class="num">۰۹۱۲۹۹۸۸۷۷۶</td>
+                    <td><span class="status status--ok">فعال</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="review">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ن</span><span><strong>آقای نوری</strong><small>کد پرسنلی ۱۱۶۲</small></span></span></td>
+                    <td>دبیر</td>
+                    <td>ریاضی — متوسطه دوم</td>
+                    <td class="num">۰۹۱۷۴۴۵۵۶۶۷</td>
+                    <td><span class="status status--review">مرخصی</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                  <tr data-status="ok">
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ر</span><span><strong>خانم رحیمی</strong><small>کد پرسنلی ۱۱۸۰</small></span></span></td>
+                    <td>مشاور</td>
+                    <td>مشاوره تربیتی</td>
+                    <td class="num">۰۹۱۲۵۵۶۶۷۷۸</td>
+                    <td><span class="status status--ok">فعال</span></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="view" aria-label="مشاهده"><svg class="ic"><use href="#i-eye"/></svg></button><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ATTENDANCE ================= -->
+        <section class="admin-view" id="view-attendance" aria-label="حضور و غیاب">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">امروز • شنبه ۲۴ آبان</span>
+              <h1 class="admin-title">حضور و غیاب</h1>
+              <p class="admin-sub">ثبت حضور کلاس‌ها و پیگیری غیبت‌های امروز.</p>
+            </div>
+            <button class="btn btn--dark btn--sm" type="button" data-toast="حضور و غیاب امروز ثبت شد.">
+              <span class="dot" aria-hidden="true"></span>
+              ثبت نهایی
+            </button>
+          </div>
+
+          <div class="stat-grid admin-stats">
+            <article class="stat-card">
+              <div class="stat-card__top"><span class="stat-card__label">حاضر</span><span class="stat-card__icon"><svg class="ic"><use href="#i-check-circle"/></svg></span></div>
+              <div class="stat-card__value">۸۱۲</div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-trend"/></svg> ۹۶٪ دانش‌آموزان</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top"><span class="stat-card__label">غایب</span><span class="stat-card__icon stat-card__icon--coral"><svg class="ic"><use href="#i-close"/></svg></span></div>
+              <div class="stat-card__value">۱۸</div>
+              <span class="stat-card__trend stat-card__trend--coral"><svg class="ic"><use href="#i-clock"/></svg> نیازمند پیگیری</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top"><span class="stat-card__label">تأخیر</span><span class="stat-card__icon stat-card__icon--sand"><svg class="ic"><use href="#i-clock"/></svg></span></div>
+              <div class="stat-card__value">۹</div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-arrow-down"/></svg> ۲ مورد کمتر از دیروز</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top"><span class="stat-card__label">کلاس‌های ثبت‌شده</span><span class="stat-card__icon stat-card__icon--lime"><svg class="ic"><use href="#i-calendar"/></svg></span></div>
+              <div class="stat-card__value">۱۸ / ۲۴</div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-clock"/></svg> ۶ کلاس باقی‌مانده</span>
+            </article>
+          </div>
+
+          <div class="card data-card">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">ثبت امروز</span>
+                <h3>لیست حضور — هفتم الف</h3>
+              </div>
+              <select class="select-mini" aria-label="انتخاب کلاس">
+                <option>هفتم الف</option>
+                <option>دهم تجربی ۱</option>
+                <option>چهارم ب</option>
+                <option>هشتم ب</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">دانش‌آموز</th>
+                    <th scope="col">ولی</th>
+                    <th scope="col">وضعیت امروز</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm">س</span><span><strong>سارا رضایی</strong><small>کد ۱۴۰۴۱۲۳</small></span></span></td>
+                    <td>مریم رضایی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت سارا رضایی">
+                      <button type="button" class="attend is-active" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">ن</span><span><strong>نگار موسوی</strong><small>کد ۱۴۰۴۱۵۶</small></span></span></td>
+                    <td>سمیرا موسوی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت نگار موسوی">
+                      <button type="button" class="attend is-active" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ز</span><span><strong>زینب حسینی</strong><small>کد ۱۴۰۴۱۰۴</small></span></span></td>
+                    <td>مریم حسینی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت زینب حسینی">
+                      <button type="button" class="attend is-active" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ک</span><span><strong>کوثر رحیمی</strong><small>کد ۱۴۰۴۱۶۹</small></span></span></td>
+                    <td>نرگس رحیمی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت کوثر رحیمی">
+                      <button type="button" class="attend is-active" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ی</span><span><strong>یاسمن قاسمی</strong><small>کد ۱۴۰۴۱۸۸</small></span></span></td>
+                    <td>لیلا قاسمی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت یاسمن قاسمی">
+                      <button type="button" class="attend is-active" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm avatar--coral">ز</span><span><strong>زهرا کریمی</strong><small>کد ۱۴۰۴۱۳۲</small></span></span></td>
+                    <td>سمیه کریمی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت زهرا کریمی">
+                      <button type="button" class="attend" data-attend="present">حاضر</button>
+                      <button type="button" class="attend is-active" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ف</span><span><strong>فاطمه اکبری</strong><small>کد ۱۴۰۴۱۴۷</small></span></span></td>
+                    <td>زهره اکبری</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت فاطمه اکبری">
+                      <button type="button" class="attend is-active" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm">م</span><span><strong>محدثه شریفی</strong><small>کد ۱۴۰۴۱۷۳</small></span></span></td>
+                    <td>مرضیه شریفی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت محدثه شریفی">
+                      <button type="button" class="attend" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend is-active" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-user"><span class="avatar avatar--sm">ر</span><span><strong>ریحانه صادقی</strong><small>کد ۱۴۰۴۱۹۵</small></span></span></td>
+                    <td>ناهید صادقی</td>
+                    <td><div class="attend-group" role="group" aria-label="وضعیت ریحانه صادقی">
+                      <button type="button" class="attend is-active" data-attend="present">حاضر</button>
+                      <button type="button" class="attend" data-attend="late">تأخیر</button>
+                      <button type="button" class="attend" data-attend="absent">غایب</button>
+                    </div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-foot">
+              <span class="table-foot__info">نمایش ۹ از ۲۸ دانش‌آموز این کلاس</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-toast="پیام پیگیری غیبت برای اولیا ارسال شد.">
+                <svg class="ic"><use href="#i-send"/></svg>
+                پیگیری غیبت‌ها
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= FINANCE ================= -->
+        <section class="admin-view" id="view-finance" aria-label="مالی و شهریه">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">سال تحصیلی ۱۴۰۵–۱۴۰۶</span>
+              <h1 class="admin-title">مالی و شهریه</h1>
+              <p class="admin-sub">وصول اقساط، بدهی‌ها و ثبت پرداخت‌های دانش‌آموزان.</p>
+            </div>
+            <div class="admin-head__actions">
+              <button class="btn btn--ghost btn--sm" type="button" data-export="finance">
+                <svg class="ic"><use href="#i-download"/></svg>
+                گزارش مالی
+              </button>
+              <button class="btn btn--dark btn--sm" type="button" data-modal="payment">
+                <span class="dot" aria-hidden="true"></span>
+                ثبت پرداخت
+              </button>
+            </div>
+          </div>
+
+          <div class="stat-grid admin-stats admin-stats--3">
+            <article class="stat-card">
+              <div class="stat-card__top"><span class="stat-card__label">دریافتی آذر</span><span class="stat-card__icon"><svg class="ic"><use href="#i-wallet"/></svg></span></div>
+              <div class="stat-card__value">۴۸۲ <small>میلیون تومان</small></div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-trend"/></svg> ۹۲٪ وصول</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top"><span class="stat-card__label">معوق</span><span class="stat-card__icon stat-card__icon--coral"><svg class="ic"><use href="#i-clock"/></svg></span></div>
+              <div class="stat-card__value">۴۲ <small>میلیون تومان</small></div>
+              <span class="stat-card__trend stat-card__trend--coral"><svg class="ic"><use href="#i-users"/></svg> ۵ خانواده</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__top"><span class="stat-card__label">تخفیف و بورسیه</span><span class="stat-card__icon stat-card__icon--lime"><svg class="ic"><use href="#i-heart"/></svg></span></div>
+              <div class="stat-card__value">۲۶ <small>میلیون تومان</small></div>
+              <span class="stat-card__trend"><svg class="ic"><use href="#i-star"/></svg> ۱۴ پرونده</span>
+            </article>
+          </div>
+
+          <div class="admin-grid">
+            <section class="card admin-span-5">
+              <div class="card-head">
+                <div><span class="card-kicker">روند وصول</span><h3>شش ماه گذشته</h3></div>
+                <span class="chip chip--lime">تومان</span>
+              </div>
+              <div class="bars bars--lime" role="img" aria-label="نمودار وصول شهریه">
+                <div class="bars__col"><span class="bars__value">۳۶۰</span><span class="bars__bar" style="--v:52%"></span><b>خرداد</b></div>
+                <div class="bars__col"><span class="bars__value">۳۹۵</span><span class="bars__bar" style="--v:58%"></span><b>تیر</b></div>
+                <div class="bars__col"><span class="bars__value">۴۲۰</span><span class="bars__bar" style="--v:64%"></span><b>مرداد</b></div>
+                <div class="bars__col"><span class="bars__value">۴۶۰</span><span class="bars__bar" style="--v:72%"></span><b>شهریور</b></div>
+                <div class="bars__col"><span class="bars__value">۴۷۵</span><span class="bars__bar" style="--v:76%"></span><b>مهر</b></div>
+                <div class="bars__col"><span class="bars__value">۴۸۲</span><span class="bars__bar bars__bar--on" style="--v:82%"></span><b>آبان</b></div>
+              </div>
+            </section>
+
+            <section class="card admin-span-7">
+              <div class="card-head">
+                <div><span class="card-kicker">اقساط</span><h3>آخرین پرداخت‌ها</h3></div>
+                <a class="card-link" href="#" data-toast="فهرست کامل پرداخت‌ها باز شد.">همه <svg class="ic"><use href="#i-arrow-left"/></svg></a>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table data-table--compact">
+                  <thead>
+                    <tr><th scope="col">دانش‌آموز</th><th scope="col">بابت</th><th scope="col">مبلغ</th><th scope="col">وضعیت</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>سارا رضایی</td><td>قسط سوم آذر</td><td class="num">۱۲٬۵۰۰٬۰۰۰</td><td><span class="status status--review">در انتظار</span></td></tr>
+                    <tr><td>امیرعلی رضایی</td><td>قسط سوم آذر</td><td class="num">۹٬۸۰۰٬۰۰۰</td><td><span class="status status--ok">پرداخت‌شده</span></td></tr>
+                    <tr><td>محمدطه کریمی</td><td>قسط دوم</td><td class="num">۱۴٬۲۰۰٬۰۰۰</td><td><span class="status status--ok">پرداخت‌شده</span></td></tr>
+                    <tr><td>علی صادقی</td><td>قسط اول</td><td class="num">۸٬۵۰۰٬۰۰۰</td><td><span class="status status--no">معوق</span></td></tr>
+                    <tr><td>نگار موسوی</td><td>قسط سوم آذر</td><td class="num">۱۱٬۳۰۰٬۰۰۰</td><td><span class="status status--ok">پرداخت‌شده</span></td></tr>
+                    <tr><td>یاسمن قاسمی</td><td>ثبت‌نام</td><td class="num">۶٬۰۰۰٬۰۰۰</td><td><span class="status status--ok">پرداخت‌شده</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ================= CONTENT (CMS) ================= -->
+        <section class="admin-view" id="view-content" aria-label="مدیریت محتوای سایت">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">مدیریت همهٔ بخش‌های سایت</span>
+              <h1 class="admin-title">محتوای سایت</h1>
+              <p class="admin-sub">ترتیب، نمایش و متن همهٔ بخش‌های صفحه اصلی و صفحات سایت را از اینجا کنترل کنید.</p>
+            </div>
+            <div class="admin-head__actions">
+              <a class="btn btn--ghost btn--sm" href="index.html" target="_blank" rel="noopener">
+                <svg class="ic"><use href="#i-external"/></svg>
+                مشاهده سایت
+              </a>
+              <button class="btn btn--dark btn--sm" type="button" data-toast="نسخهٔ پیش‌نویس سایت ذخیره شد.">
+                <span class="dot" aria-hidden="true"></span>
+                انتشار تغییرات
+              </button>
+            </div>
+          </div>
+
+          <div class="admin-note">
+            <svg class="ic"><use href="#i-shield"/></svg>
+            <span>تغییرات در نسخهٔ نمایشی ذخیره می‌شوند. در نسخهٔ نهایی، این بخش به مدیریت محتوا (CMS) متصل می‌شود.</span>
+          </div>
+
+          <div class="card cms-card">
+            <div class="card-head">
+              <div>
+                <span class="card-kicker">صفحه اصلی</span>
+                <h3>بخش‌های صفحه اول</h3>
+              </div>
+              <span class="chip chip--lime">۱۱ بخش</span>
+            </div>
+
+            <ul class="cms-list">
+              <li class="cms-row" data-section="announce" data-title="نوار اعلان بالای سایت" data-sub="متن اعلان، لینک و وضعیت نمایش">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-bell"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>نوار اعلان بالای سایت</strong>
+                  <small>متن اعلان، لینک و وضعیت نمایش</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۱ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش نوار اعلان"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="announce">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="header" data-title="هدر و منوی اصلی" data-sub="لوگو، آیتم‌های منو، دکمهٔ ورود و پیش‌ثبت‌نام">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-grid"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>هدر و منوی اصلی</strong>
+                  <small>لوگو، آیتم‌های منو، دکمهٔ ورود و پیش‌ثبت‌نام</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۸ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش هدر"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="header">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="hero" data-title="بخش هیرو (صفحه اول)" data-sub="عنوان اصلی، زیرعنوان، دو تصویر و آمار">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-image"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>بخش هیرو (صفحه اول)</strong>
+                  <small>عنوان اصلی، زیرعنوان، دو تصویر و آمار</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۹ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش هیرو"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="hero">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="about" data-title="درباره مجتمع" data-sub="متن معرفی، اصول تربیتی و تصویر کلاژ">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-book"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>درباره مجتمع</strong>
+                  <small>متن معرفی، اصول تربیتی و تصویر کلاژ</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۶ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش درباره مجتمع"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="about">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="levels" data-title="مقاطع تحصیلی" data-sub="کارت‌های مقاطع، سن و توضیحات">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-cap"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>مقاطع تحصیلی</strong>
+                  <small>کارت‌های مقاطع، سن و توضیحات</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۴ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش مقاطع"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="levels">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="features" data-title="امکانات و افتخارات" data-sub="بنتوی امکانات، افتخارات و تصاویر">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-trophy"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>امکانات و افتخارات</strong>
+                  <small>بنتوی امکانات، افتخارات و تصاویر</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۵ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش امکانات"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="features">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="quote" data-title="نظر اولیا" data-sub="نقل‌قول‌ها و امتیاز خانواده‌ها">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-quote"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>نظر اولیا</strong>
+                  <small>نقل‌قول‌ها و امتیاز خانواده‌ها</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۳ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش نظر اولیا"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="quote">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="news" data-title="اخبار و رویدادها" data-sub="انتشار، دسته‌بندی و تصاویر اخبار">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-file"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>اخبار و رویدادها</strong>
+                  <small>انتشار، دسته‌بندی و تصاویر اخبار</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۱۲ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش اخبار"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="news">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="register" data-title="پیش‌ثبت‌نام" data-sub="فرم، متن‌های راهنما و پیام موفقیت">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-clipboard"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>پیش‌ثبت‌نام</strong>
+                  <small>فرم، متن‌های راهنما و پیام موفقیت</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۱ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش پیش‌ثبت‌نام"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="register">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="principal" data-title="ارتباط با مدیر" data-sub="معرفی، تلفن دفتر و فرم پیام">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-user"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>ارتباط با مدیر</strong>
+                  <small>معرفی، تلفن دفتر و فرم پیام</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۱ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش ارتباط با مدیر"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="principal">ویرایش</button>
+                </span>
+              </li>
+
+              <li class="cms-row" data-section="footer" data-title="فوتر و اطلاعات تماس" data-sub="شعبه‌ها، تلفن‌ها و شبکه‌های اجتماعی">
+                <span class="cms-row__icon"><svg class="ic"><use href="#i-layers"/></svg></span>
+                <span class="cms-row__body">
+                  <strong>فوتر و اطلاعات تماس</strong>
+                  <small>شعبه‌ها، تلفن‌ها و شبکه‌های اجتماعی</small>
+                </span>
+                <span class="cms-row__meta"><span class="chip">۶ آیتم</span></span>
+                <label class="switch"><input type="checkbox" checked aria-label="نمایش فوتر"><span></span></label>
+                <span class="cms-actions">
+                  <button class="icon-mini" type="button" data-move="up" aria-label="جابه‌جایی به بالا"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+                  <button class="icon-mini" type="button" data-move="down" aria-label="جابه‌جایی به پایین"><svg class="ic"><use href="#i-arrow-down"/></svg></button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-edit-content="footer">ویرایش</button>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="admin-grid">
+            <section class="card admin-span-6">
+              <div class="card-head">
+                <div><span class="card-kicker">جنبه‌های ظاهری</span><h3>رنگ‌ها و لوگو</h3></div>
+                <button class="card-link" type="button" data-edit-content="branding">ویرایش <svg class="ic"><use href="#i-arrow-left"/></svg></button>
+              </div>
+              <div class="branding-row">
+                <img class="branding-row__logo" src="assets/img/logo-pvesal.png" alt="لوگوی مجتمع">
+                <div class="branding-row__swatches">
+                  <span class="swatch" style="--c:#0c332b"><small>سبز تیره</small></span>
+                  <span class="swatch" style="--c:#ddf26a"><small>لیمویی</small></span>
+                  <span class="swatch" style="--c:#ff7b5d"><small>مرجانی</small></span>
+                  <span class="swatch" style="--c:#f6f0e4"><small>کرم</small></span>
+                </div>
+              </div>
+            </section>
+
+            <section class="card admin-span-6">
+              <div class="card-head">
+                <div><span class="card-kicker">سئو</span><h3>عنوان و توضیح سایت</h3></div>
+                <button class="card-link" type="button" data-edit-content="seo">ویرایش <svg class="ic"><use href="#i-arrow-left"/></svg></button>
+              </div>
+              <div class="seo-preview">
+                <strong>مجتمع آموزشی شهدای رهپویان وصال | اینجا فقط یک مدرسه نیست</strong>
+                <span>pvesal.ir</span>
+                <p>تربیت محور، از پیش‌دبستانی تا متوسطه دوم، در چهار شعبه پسرانه و دخترانه در شیراز.</p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ================= NEWS ================= -->
+        <section class="admin-view" id="view-news" aria-label="اخبار و اطلاعیه‌ها">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">مدیریت محتوا</span>
+              <h1 class="admin-title">اخبار و اطلاعیه‌ها</h1>
+              <p class="admin-sub">انتشار خبر، اطلاعیه و رویدادهای مجتمع در سایت.</p>
+            </div>
+            <button class="btn btn--dark btn--sm" type="button" data-modal="news">
+              <span class="dot" aria-hidden="true"></span>
+              خبر جدید
+            </button>
+          </div>
+
+          <div class="card data-card">
+            <div class="toolbar">
+              <div class="segmented" data-filter-group="news">
+                <button type="button" class="seg is-active" data-status-filter="all">همه <span>۵</span></button>
+                <button type="button" class="seg" data-status-filter="published">منتشرشده</button>
+                <button type="button" class="seg" data-status-filter="draft">پیش‌نویس</button>
+              </div>
+              <div class="toolbar__spacer"></div>
+              <label class="search-field">
+                <svg class="ic"><use href="#i-search"/></svg>
+                <input type="search" data-search="news" placeholder="جست‌وجوی عنوان خبر…">
+              </label>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table" data-table="news">
+                <thead>
+                  <tr>
+                    <th scope="col">عنوان</th>
+                    <th scope="col">دسته</th>
+                    <th scope="col">تاریخ</th>
+                    <th scope="col">بازدید</th>
+                    <th scope="col">نمایش</th>
+                    <th scope="col" class="th-actions">عملیات</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="published">
+                    <td><span class="cell-user"><span class="cell-thumb"></span><span><strong>جلسه اولیا و مربیان</strong><small>۲ خط متن نمونه</small></span></span></td>
+                    <td>رویداد</td>
+                    <td>۲۴ آبان ۱۴۰۴</td>
+                    <td class="num">۱٬۲۴۰</td>
+                    <td><label class="switch"><input type="checkbox" checked aria-label="نمایش خبر"><span></span></label></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button><button class="icon-mini icon-mini--no" type="button" data-action="delete" aria-label="حذف"><svg class="ic"><use href="#i-trash"/></svg></button></td>
+                  </tr>
+                  <tr data-status="published">
+                    <td><span class="cell-user"><span class="cell-thumb"></span><span><strong>اردوی علمی پایه نهم</strong><small>۲ خط متن نمونه</small></span></span></td>
+                    <td>اردو</td>
+                    <td>۲۱ آبان ۱۴۰۴</td>
+                    <td class="num">۹۸۵</td>
+                    <td><label class="switch"><input type="checkbox" checked aria-label="نمایش خبر"><span></span></label></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button><button class="icon-mini icon-mini--no" type="button" data-action="delete" aria-label="حذف"><svg class="ic"><use href="#i-trash"/></svg></button></td>
+                  </tr>
+                  <tr data-status="published">
+                    <td><span class="cell-user"><span class="cell-thumb"></span><span><strong>افتخارآفرینی در مسابقات رباتیک</strong><small>۲ خط متن نمونه</small></span></span></td>
+                    <td>افتخارات</td>
+                    <td>۱۸ آبان ۱۴۰۴</td>
+                    <td class="num">۲٬۱۱۰</td>
+                    <td><label class="switch"><input type="checkbox" checked aria-label="نمایش خبر"><span></span></label></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button><button class="icon-mini icon-mini--no" type="button" data-action="delete" aria-label="حذف"><svg class="ic"><use href="#i-trash"/></svg></button></td>
+                  </tr>
+                  <tr data-status="published">
+                    <td><span class="cell-user"><span class="cell-thumb"></span><span><strong>کارگاه انتخاب رشته</strong><small>۲ خط متن نمونه</small></span></span></td>
+                    <td>متوسطه دوم</td>
+                    <td>۱۵ آبان ۱۴۰۴</td>
+                    <td class="num">۶۷۰</td>
+                    <td><label class="switch"><input type="checkbox" checked aria-label="نمایش خبر"><span></span></label></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button><button class="icon-mini icon-mini--no" type="button" data-action="delete" aria-label="حذف"><svg class="ic"><use href="#i-trash"/></svg></button></td>
+                  </tr>
+                  <tr data-status="draft">
+                    <td><span class="cell-user"><span class="cell-thumb"></span><span><strong>برنامه هفتهٔ کتاب و کتاب‌خوانی</strong><small>در حال نگارش</small></span></span></td>
+                    <td>فرهنگی</td>
+                    <td>—</td>
+                    <td class="num">۰</td>
+                    <td><label class="switch"><input type="checkbox" aria-label="نمایش خبر"><span></span></label></td>
+                    <td class="td-actions"><button class="icon-mini" type="button" data-action="edit" aria-label="ویرایش"><svg class="ic"><use href="#i-edit"/></svg></button><button class="icon-mini icon-mini--no" type="button" data-action="delete" aria-label="حذف"><svg class="ic"><use href="#i-trash"/></svg></button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= MESSAGES ================= -->
+        <section class="admin-view" id="view-messages" aria-label="پیام‌ها">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">ارتباط با اولیا و همکاران</span>
+              <h1 class="admin-title">پیام‌ها</h1>
+              <p class="admin-sub">پیام‌های دریافتی از اولیا، کارکنان و دفتر مدیریت.</p>
+            </div>
+            <button class="btn btn--dark btn--sm" type="button" data-modal="message">
+              <span class="dot" aria-hidden="true"></span>
+              پیام جدید
+            </button>
+          </div>
+
+          <div class="msg-layout">
+            <div class="card inbox">
+              <div class="card-head">
+                <div><span class="card-kicker">صندوق ورودی</span><h3>۵ پیام</h3></div>
+                <span class="chip chip--coral">۲ خوانده‌نشده</span>
+              </div>
+              <ul class="inbox__list">
+                <li><button class="inbox__item is-active is-unread" type="button" data-message="m1">
+                  <span class="avatar avatar--sm">م</span>
+                  <span><strong>مریم رضایی</strong><span>دربارهٔ غیبت سارا در روز شنبه…</span></span>
+                  <small>۱۰:۲۴</small>
+                </button></li>
+                <li><button class="inbox__item is-unread" type="button" data-message="m2">
+                  <span class="avatar avatar--sm avatar--coral">ح</span>
+                  <span><strong>حسین کریمی</strong><span>درخواست دیدار با حاج آقا…</span></span>
+                  <small>۰۹:۱۰</small>
+                </button></li>
+                <li><button class="inbox__item" type="button" data-message="m3">
+                  <span class="avatar avatar--sm">ا</span>
+                  <span><strong>خانم احمدی</strong><span>فهرست نمرات کلاس هفتم آماده است…</span></span>
+                  <small>دیروز</small>
+                </button></li>
+                <li><button class="inbox__item" type="button" data-message="m4">
+                  <span class="avatar avatar--sm">ز</span>
+                  <span><strong>زهرا احمدی</strong><span>سؤال دربارهٔ شهریه پیش‌دبستانی…</span></span>
+                  <small>دیروز</small>
+                </button></li>
+                <li><button class="inbox__item" type="button" data-message="m5">
+                  <span class="avatar avatar--sm">ر</span>
+                  <span><strong>خانم رحیمی</strong><span>خلاصهٔ جلسات مشاورهٔ این هفته…</span></span>
+                  <small>۲ روز پیش</small>
+                </button></li>
+              </ul>
+            </div>
+
+            <div class="card mail-view">
+              <div class="mail-view__head">
+                <span class="avatar">م</span>
+                <div>
+                  <strong>مریم رضایی</strong>
+                  <small>ولی دانش‌آموز • سارا رضایی، پایه هفتم</small>
+                </div>
+                <span class="chip">امروز ۱۰:۲۴</span>
+              </div>
+              <div class="mail-view__body">
+                <p>سلام و وقت بخیر،</p>
+                <p>سارا روز شنبه به دلیل مراجعه به پزشک غایب بود. گواهی پزشکی را فردا به دفتر تحویل می‌دهیم.</p>
+                <p>لطفاً در صورت امکان، تکالیف آن روز را برای ما ارسال کنید.</p>
+                <p>با تشکر</p>
+              </div>
+              <form class="mail-reply" id="replyForm">
+                <label class="sr-only" for="replyText">متن پاسخ</label>
+                <textarea id="replyText" rows="3" class="reply-input" placeholder="پاسخ خود را بنویسید…"></textarea>
+                <div class="mail-reply__actions">
+                  <button class="btn btn--ghost btn--sm" type="button" data-toast="پیام به بایگانی منتقل شد.">بایگانی</button>
+                  <button class="btn btn--dark btn--sm" type="submit">
+                    <svg class="ic"><use href="#i-send"/></svg>
+                    ارسال پاسخ
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= REPORTS ================= -->
+        <section class="admin-view" id="view-reports" aria-label="گزارش‌ها">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">تحلیل عملکرد مجتمع</span>
+              <h1 class="admin-title">گزارش‌ها</h1>
+              <p class="admin-sub">گزارش پذیرش، حضور، عملکرد کلاس‌ها و وضعیت مالی.</p>
+            </div>
+            <div class="admin-head__actions">
+              <button class="btn btn--ghost btn--sm" type="button" data-export="reports">
+                <svg class="ic"><use href="#i-download"/></svg>
+                PDF
+              </button>
+              <button class="btn btn--dark btn--sm" type="button" data-export="reports-excel">
+                <span class="dot" aria-hidden="true"></span>
+                اکسل
+              </button>
+            </div>
+          </div>
+
+          <div class="admin-grid">
+            <section class="card admin-span-4">
+              <div class="card-head"><div><span class="card-kicker">حضور ماه</span><h3>میانگین حضور</h3></div></div>
+              <div class="donut-row donut-row--center">
+                <div class="donut" style="--p:96"><div class="donut__center"><b>۹۶٪</b><span>حضور</span></div></div>
+              </div>
+              <ul class="legend">
+                <li><span class="dot"></span> حاضر <b>۸۱۲</b></li>
+                <li><span class="dot dot--coral"></span> غایب <b>۱۸</b></li>
+                <li><span class="dot dot--line"></span> تأخیر <b>۹</b></li>
+              </ul>
+            </section>
+
+            <section class="card admin-span-8">
+              <div class="card-head">
+                <div><span class="card-kicker">پذیرش</span><h3>مقایسه پیش‌ثبت‌نام با سال گذشته</h3></div>
+                <span class="chip chip--lime">+۱۸٪</span>
+              </div>
+              <div class="bars bars--compare" role="img" aria-label="مقایسه پذیرش دو سال">
+                <div class="bars__col"><span class="bars__bar" style="--v:36%"></span><span class="bars__bar bars__bar--ghost" style="--v:28%"></span><b>خرداد</b></div>
+                <div class="bars__col"><span class="bars__bar" style="--v:46%"></span><span class="bars__bar bars__bar--ghost" style="--v:38%"></span><b>تیر</b></div>
+                <div class="bars__col"><span class="bars__bar" style="--v:68%"></span><span class="bars__bar bars__bar--ghost" style="--v:52%"></span><b>مرداد</b></div>
+                <div class="bars__col"><span class="bars__bar" style="--v:78%"></span><span class="bars__bar bars__bar--ghost" style="--v:64%"></span><b>شهریور</b></div>
+                <div class="bars__col"><span class="bars__bar" style="--v:56%"></span><span class="bars__bar bars__bar--ghost" style="--v:48%"></span><b>مهر</b></div>
+                <div class="bars__col"><span class="bars__bar" style="--v:92%"></span><span class="bars__bar bars__bar--ghost" style="--v:74%"></span><b>آبان</b></div>
+              </div>
+              <div class="admin-foot">
+                <span><span class="dot"></span> امسال &nbsp; <span class="dot dot--line"></span> سال گذشته</span>
+              </div>
+            </section>
+
+            <section class="card admin-span-12">
+              <div class="card-head">
+                <div><span class="card-kicker">عملکرد</span><h3>رتبه‌بندی کلاس‌ها</h3></div>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table data-table--compact">
+                  <thead><tr><th>کلاس</th><th>میانگین نمره</th><th>حضور</th><th>تکالیف انجام‌شده</th><th>وضعیت</th></tr></thead>
+                  <tbody>
+                    <tr><td>هفتم الف</td><td class="num">۱۸٫۷۵</td><td class="num">۹۸٪</td><td class="num">۹۴٪</td><td><span class="status status--ok">عالی</span></td></tr>
+                    <tr><td>دهم تجربی ۱</td><td class="num">۱۷٫۴۰</td><td class="num">۹۶٪</td><td class="num">۹۱٪</td><td><span class="status status--ok">خوب</span></td></tr>
+                    <tr><td>هشتم ب</td><td class="num">۱۶٫۹۰</td><td class="num">۹۴٪</td><td class="num">۸۸٪</td><td><span class="status status--review">متوسط</span></td></tr>
+                    <tr><td>چهارم ب</td><td class="num">۱۷٫۱۰</td><td class="num">۹۷٪</td><td class="num">۹۰٪</td><td><span class="status status--ok">خوب</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ================= SETTINGS ================= -->
+        <section class="admin-view" id="view-settings" aria-label="تنظیمات">
+          <div class="admin-head">
+            <div>
+              <span class="dash__eyebrow">پیکربندی پنل</span>
+              <h1 class="admin-title">تنظیمات</h1>
+              <p class="admin-sub">اطلاعات مجتمع، سال تحصیلی، کاربران و پشتیبان‌گیری.</p>
+            </div>
+          </div>
+
+          <div class="admin-grid">
+            <section class="card admin-span-7">
+              <div class="card-head">
+                <div><span class="card-kicker">مشخصات</span><h3>اطلاعات مجتمع</h3></div>
+              </div>
+              <form class="settings-form" data-settings-form>
+                <div class="principal__row">
+                  <div class="field"><label for="sName">نام مجتمع</label><input id="sName" type="text" value="مجتمع آموزشی شهدای رهپویان وصال"></div>
+                  <div class="field"><label for="sYear">سال تحصیلی</label><input id="sYear" type="text" value="۱۴۰۵–۱۴۰۶"></div>
+                </div>
+                <div class="principal__row">
+                  <div class="field"><label for="sPhone1">تلفن دفتر</label><input id="sPhone1" type="tel" dir="ltr" value="071-32363307"></div>
+                  <div class="field"><label for="sPhone2">روابط عمومی</label><input id="sPhone2" type="tel" dir="ltr" value="0917-289-1139"></div>
+                </div>
+                <div class="field"><label for="sAddress">نشانی شعبهٔ مرکزی</label><input id="sAddress" type="text" value="شیراز، خیابان ملاصدرا، ابتدای خیابان هدایت غربی، پلاک ۲۰۷"></div>
+                <div class="field"><label for="sNotice">متن نوار اعلان سایت</label><input id="sNotice" type="text" value="پیش‌ثبت‌نام سال تحصیلی ۱۴۰۵–۱۴۰۶ آغاز شد — ظرفیت هر شعبه محدود است."></div>
+                <button class="btn btn--dark btn--sm" type="submit">
+                  <span class="dot" aria-hidden="true"></span>
+                  ذخیره تنظیمات
+                </button>
+              </form>
+            </section>
+
+            <section class="card admin-span-5">
+              <div class="card-head">
+                <div><span class="card-kicker">امنیت</span><h3>کاربران و دسترسی‌ها</h3></div>
+                <button class="card-link" type="button" data-modal="user">افزودن <svg class="ic"><use href="#i-arrow-left"/></svg></button>
+              </div>
+              <ul class="mini-list">
+                <li><span class="avatar avatar--sm">م</span><span class="mini-list__body"><strong>مدیر مجتمع</strong><small>دسترسی کامل</small></span><span class="status status--ok">فعال</span></li>
+                <li><span class="avatar avatar--sm">ا</span><span class="mini-list__body"><strong>خانم احمدی</strong><small>دبیر — ثبت نمره و حضور</small></span><span class="status status--ok">فعال</span></li>
+                <li><span class="avatar avatar--sm">ح</span><span class="mini-list__body"><strong>حسابدار</strong><small>مالی — مشاهده و ثبت پرداخت</small></span><span class="status status--review">محدود</span></li>
+              </ul>
+              <div class="settings-block">
+                <span class="card-kicker">پشتیبان‌گیری</span>
+                <p>آخرین نسخهٔ پشتیبان: امروز، ۰۲:۰۰</p>
+                <div class="settings-block__actions">
+                  <button class="btn btn--ghost btn--sm" type="button" data-toast="نسخهٔ پشتیبان جدید ساخته شد.">
+                    <svg class="ic"><use href="#i-refresh"/></svg>
+                    پشتیبان‌گیری
+                  </button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-toast="فایل پشتیبان دانلود شد.">
+                    <svg class="ic"><use href="#i-download"/></svg>
+                    دانلود
+                  </button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- content edit drawer -->
+  <div class="edit-backdrop" id="editBackdrop" aria-hidden="true"></div>
+  <aside class="edit-drawer" id="editDrawer" aria-hidden="true" aria-labelledby="editDrawerTitle">
+    <div class="edit-drawer__head">
+      <div>
+        <span class="card-kicker">ویرایش بخش سایت</span>
+        <h2 id="editDrawerTitle">بخش</h2>
+      </div>
+      <button class="icon-mini" type="button" id="editClose" aria-label="بستن"><svg class="ic"><use href="#i-close"/></svg></button>
+    </div>
+    <form class="edit-drawer__body" id="contentForm">
+      <div class="field"><label for="editTitle">عنوان بخش</label><input id="editTitle" type="text" required></div>
+      <div class="field"><label for="editSub">توضیح کوتاه</label><input id="editSub" type="text"></div>
+      <div class="field"><label for="editBody">متن اصلی</label><textarea id="editBody" rows="4"></textarea></div>
+      <div class="field"><label for="editLink">لینک دکمه (اختیاری)</label><input id="editLink" type="text" dir="ltr" placeholder="#register"></div>
+      <label class="switch switch--row"><input type="checkbox" id="editVisible" checked> <span></span> نمایش این بخش در سایت</label>
+      <p class="form-note"><svg class="ic"><use href="#i-shield"/></svg> تغییرات پس از انتشار اعمال می‌شوند.</p>
+      <div class="edit-drawer__foot">
+        <button class="btn btn--ghost btn--sm" type="button" id="editCancel">انصراف</button>
+        <button class="btn btn--dark btn--sm" type="submit">
+          <span class="dot" aria-hidden="true"></span>
+          ذخیره تغییرات
+        </button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- generic modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__head">
+        <h2 id="modalTitle">عنوان</h2>
+        <button class="icon-mini" type="button" data-close-modal aria-label="بستن"><svg class="ic"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg class="ic"><use href="#i-check-circle"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>
